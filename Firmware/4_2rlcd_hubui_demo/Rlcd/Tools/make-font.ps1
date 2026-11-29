@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
-$chars = ' 总览速率设置链路端口合计下传上传无已连接行协商状态待入通道数量引脚分配信号控制器未功能预留只读外设备卡网板载内部—·↓↑/.-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
+$chars = ' 总览速率设置链路端口合计下传上传无已连接行协商状态待入通道数量引脚分配信号控制器未功能预留只读外设备卡网板载内部扩展台—·↓↑/.-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
 $font = New-Object Drawing.Font('Microsoft YaHei',18,[Drawing.FontStyle]::Bold,[Drawing.GraphicsUnit]::Pixel)
 $fmt = [Drawing.StringFormat]::GenericTypographic.Clone()
 $fmt.FormatFlags = $fmt.FormatFlags -bor [Drawing.StringFormatFlags]::MeasureTrailingSpaces
@@ -23,6 +23,7 @@ if (($maxY-$minY+1) -gt 20) { throw "Ink height exceeds 20: $minY..$maxY" }
 $lines = [Collections.Generic.List[string]]::new()
 $lines.Add('/* Generated 18px bold monochrome subset; see make-font.ps1. */')
 $lines.Add('#include "rlcd_font.h"')
+$lines.Add('#if !RLCD_FONT_ALIBABA')
 $lines.Add('const RlcdGlyph rlcd_glyphs[] = {')
 foreach ($glyph in $glyphs) {
     $rows = @()
@@ -38,6 +39,7 @@ foreach ($glyph in $glyphs) {
 }
 $lines.Add('};')
 $lines.Add('const unsigned rlcd_glyph_count = sizeof(rlcd_glyphs)/sizeof(rlcd_glyphs[0]);')
+$lines.Add('#endif')
 [IO.File]::WriteAllLines((Join-Path $PSScriptRoot 'rlcd_font.c'),$lines,[Text.UTF8Encoding]::new($false))
 $font.Dispose(); $fmt.Dispose()
 Write-Output "Generated $($glyphs.Count) glyphs, ink y=$minY..$maxY"

@@ -1,0 +1,1502 @@
+Archive member included to satisfy reference by file (symbol)
+
+d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+                              ./Board/Peripheral/src/CH58x_flash.o (FLASH_EEPROM_CMD)
+d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_divdi3.o)
+                              ./Board/Peripheral/src/CH58x_clk.o (__divdi3)
+d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_clz.o)
+                              d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_divdi3.o) (__clz_tab)
+d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-memset.o)
+                              ./Rlcd/st7305.o (memset)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 ./User/main.o
+ .data          0x0000000000000000        0x0 ./User/main.o
+ .bss           0x0000000000000000        0x0 ./User/main.o
+ .text          0x0000000000000000        0x0 ./Rlcd/board_touch_reserved.o
+ .data          0x0000000000000000        0x0 ./Rlcd/board_touch_reserved.o
+ .bss           0x0000000000000000        0x0 ./Rlcd/board_touch_reserved.o
+ .text          0x0000000000000000        0x0 ./Rlcd/rlcd_demo.o
+ .data          0x0000000000000000        0x0 ./Rlcd/rlcd_demo.o
+ .bss           0x0000000000000000        0x0 ./Rlcd/rlcd_demo.o
+ .text.RlcdDemo_SetScene
+                0x0000000000000000       0x28 ./Rlcd/rlcd_demo.o
+ .text.RlcdDemo_SetAutoCycle
+                0x0000000000000000       0x16 ./Rlcd/rlcd_demo.o
+ .text.RlcdDemo_SetAnimation
+                0x0000000000000000        0xe ./Rlcd/rlcd_demo.o
+ .text          0x0000000000000000        0x0 ./Rlcd/rlcd_font.o
+ .data          0x0000000000000000        0x0 ./Rlcd/rlcd_font.o
+ .bss           0x0000000000000000        0x0 ./Rlcd/rlcd_font.o
+ .text          0x0000000000000000        0x0 ./Rlcd/st7305.o
+ .data          0x0000000000000000        0x0 ./Rlcd/st7305.o
+ .bss           0x0000000000000000        0x0 ./Rlcd/st7305.o
+ .text.ST7305_InvertRect
+                0x0000000000000000       0xac ./Rlcd/st7305.o
+ .text.ST7305_ReadTE
+                0x0000000000000000        0xe ./Rlcd/st7305.o
+ .text          0x0000000000000000        0x0 ./Board/Startup/startup_CH585.o
+ .data          0x0000000000000000        0x0 ./Board/Startup/startup_CH585.o
+ .bss           0x0000000000000000        0x0 ./Board/Startup/startup_CH585.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_adc.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_adc.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_DataCalib_Rough
+                0x0000000000000000       0x8c ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_ExtSingleChSampInit
+                0x0000000000000000       0x4c ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_ExtDiffChSampInit
+                0x0000000000000000       0x4c ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_InterTSSampInit
+                0x0000000000000000       0x40 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_InterBATSampInit
+                0x0000000000000000       0x36 ./Board/Peripheral/src/CH58x_adc.o
+ .text.TouchKey_ChSampInit
+                0x0000000000000000       0x2c ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_ExcutSingleConver
+                0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_adc.o
+ .text.TouchKey_ExcutSingleConver
+                0x0000000000000000       0x2e ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_AutoConverCycle
+                0x0000000000000000        0xa ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_DMACfg
+                0x0000000000000000       0x48 ./Board/Peripheral/src/CH58x_adc.o
+ .text.adc_to_temperature_celsius
+                0x0000000000000000       0x28 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverSignalPGA_MINUS_12dB
+                0x0000000000000000       0x18 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverSignalPGA_MINUS_6dB
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverSignalPGA_0dB
+                0x0000000000000000       0x10 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverSignalPGA_6dB
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverSignalPGA_12dB
+                0x0000000000000000       0x10 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverSignalPGA_18dB
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverSignalPGA_24dB
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverDiffPGA_MINUS_12dB
+                0x0000000000000000       0x18 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverDiffPGA_MINUS_6dB
+                0x0000000000000000       0x18 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverDiffPGA_0dB
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverDiffPGA_6dB
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverDiffPGA_12dB
+                0x0000000000000000       0x10 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverDiffPGA_18dB
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_adc.o
+ .text.ADC_VoltConverDiffPGA_24dB
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_adc.o
+ .debug_info    0x0000000000000000      0x64f ./Board/Peripheral/src/CH58x_adc.o
+ .debug_abbrev  0x0000000000000000      0x191 ./Board/Peripheral/src/CH58x_adc.o
+ .debug_loclists
+                0x0000000000000000      0x36b ./Board/Peripheral/src/CH58x_adc.o
+ .debug_aranges
+                0x0000000000000000       0xe0 ./Board/Peripheral/src/CH58x_adc.o
+ .debug_rnglists
+                0x0000000000000000       0xee ./Board/Peripheral/src/CH58x_adc.o
+ .debug_line    0x0000000000000000      0xaa9 ./Board/Peripheral/src/CH58x_adc.o
+ .debug_str     0x0000000000000000      0x682 ./Board/Peripheral/src/CH58x_adc.o
+ .debug_line_str
+                0x0000000000000000      0x317 ./Board/Peripheral/src/CH58x_adc.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_adc.o
+ .debug_frame   0x0000000000000000      0x1a0 ./Board/Peripheral/src/CH58x_adc.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_adc.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_clk.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_clk.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_clk.o
+ .text.LClk32K_Cfg
+                0x0000000000000000       0x66 ./Board/Peripheral/src/CH58x_clk.o
+ .text.HSECFG_Current
+                0x0000000000000000       0x4e ./Board/Peripheral/src/CH58x_clk.o
+ .text.LSICFG_Current
+                0x0000000000000000       0x50 ./Board/Peripheral/src/CH58x_clk.o
+ .text.LSECFG_Current
+                0x0000000000000000       0x4e ./Board/Peripheral/src/CH58x_clk.o
+ .text.LClk32K_Select
+                0x0000000000000000       0x6a ./Board/Peripheral/src/CH58x_clk.o
+ .text.LSECFG_Capacitance
+                0x0000000000000000       0x50 ./Board/Peripheral/src/CH58x_clk.o
+ .text.RTC_InitTime
+                0x0000000000000000      0x1c2 ./Board/Peripheral/src/CH58x_clk.o
+ .text.RTC_GetTime
+                0x0000000000000000      0x158 ./Board/Peripheral/src/CH58x_clk.o
+ .text.RTC_SetCycle32k
+                0x0000000000000000       0x68 ./Board/Peripheral/src/CH58x_clk.o
+ .highcode.RTC_GetCycle32k
+                0x0000000000000000       0x18 ./Board/Peripheral/src/CH58x_clk.o
+ .text.Calibration_LSI
+                0x0000000000000000      0x8ec ./Board/Peripheral/src/CH58x_clk.o
+ .text.RTC_TMRFunCfg
+                0x0000000000000000       0x84 ./Board/Peripheral/src/CH58x_clk.o
+ .text.RTC_TRIGFunCfg
+                0x0000000000000000       0x6e ./Board/Peripheral/src/CH58x_clk.o
+ .text.RTC_ModeFunDisable
+                0x0000000000000000       0x5a ./Board/Peripheral/src/CH58x_clk.o
+ .text.RTC_GetITFlag
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_clk.o
+ .text.RTC_ClearITFlag
+                0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_clk.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_flash.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_flash.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_flash.o
+ .text.FLASH_ROM_READ
+                0x0000000000000000       0x1c ./Board/Peripheral/src/CH58x_flash.o
+ .text.UserOptionByteConfig
+                0x0000000000000000       0xd8 ./Board/Peripheral/src/CH58x_flash.o
+ .text.UserOptionByteClose_SWD
+                0x0000000000000000       0x7e ./Board/Peripheral/src/CH58x_flash.o
+ .text.UserOptionByte_Active
+                0x0000000000000000       0x86 ./Board/Peripheral/src/CH58x_flash.o
+ .text.GET_UNIQUE_ID
+                0x0000000000000000       0x4a ./Board/Peripheral/src/CH58x_flash.o
+ .debug_info    0x0000000000000000      0x4d0 ./Board/Peripheral/src/CH58x_flash.o
+ .debug_abbrev  0x0000000000000000      0x1f6 ./Board/Peripheral/src/CH58x_flash.o
+ .debug_loclists
+                0x0000000000000000      0x249 ./Board/Peripheral/src/CH58x_flash.o
+ .debug_aranges
+                0x0000000000000000       0x40 ./Board/Peripheral/src/CH58x_flash.o
+ .debug_rnglists
+                0x0000000000000000       0x3a ./Board/Peripheral/src/CH58x_flash.o
+ .debug_line    0x0000000000000000      0x58a ./Board/Peripheral/src/CH58x_flash.o
+ .debug_str     0x0000000000000000      0x310 ./Board/Peripheral/src/CH58x_flash.o
+ .debug_line_str
+                0x0000000000000000      0x31a ./Board/Peripheral/src/CH58x_flash.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_flash.o
+ .debug_frame   0x0000000000000000       0xa4 ./Board/Peripheral/src/CH58x_flash.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_flash.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_gpio.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_gpio.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_gpio.o
+ .text.GPIOB_ModeCfg
+                0x0000000000000000       0x82 ./Board/Peripheral/src/CH58x_gpio.o
+ .rodata.GPIOB_ModeCfg
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_gpio.o
+ .text.GPIOA_ITModeCfg
+                0x0000000000000000       0x74 ./Board/Peripheral/src/CH58x_gpio.o
+ .text.GPIOB_ITModeCfg
+                0x0000000000000000       0x7e ./Board/Peripheral/src/CH58x_gpio.o
+ .text.GPIOPinRemap
+                0x0000000000000000       0x1c ./Board/Peripheral/src/CH58x_gpio.o
+ .text.GPIOAGPPCfg
+                0x0000000000000000       0x1c ./Board/Peripheral/src/CH58x_gpio.o
+ .text.GPIOADigitalCfg
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_gpio.o
+ .text.GPIOBDigitalCfg
+                0x0000000000000000       0x4a ./Board/Peripheral/src/CH58x_gpio.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_i2c.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_i2c.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_Cmd  0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_GenerateSTART
+                0x0000000000000000       0x22 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_GenerateSTOP
+                0x0000000000000000       0x22 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_AcknowledgeConfig
+                0x0000000000000000       0x22 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_OwnAddress2Config
+                0x0000000000000000       0x28 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_DualAddressCmd
+                0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_GeneralCallCmd
+                0x0000000000000000       0x22 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_ITConfig
+                0x0000000000000000       0x28 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_SendData
+                0x0000000000000000        0xa ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_ReceiveData
+                0x0000000000000000        0xe ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_Send7bitAddress
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_SoftwareResetCmd
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_Init
+                0x0000000000000000      0x16e ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_NACKPositionConfig
+                0x0000000000000000       0x30 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_SMBusAlertConfig
+                0x0000000000000000       0x2c ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_TransmitPEC
+                0x0000000000000000       0x28 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_PECPositionConfig
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_CalculatePEC
+                0x0000000000000000       0x22 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_GetPEC
+                0x0000000000000000        0xc ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_ARPCmd
+                0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_StretchClockCmd
+                0x0000000000000000       0x22 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_FastModeDutyCycleConfig
+                0x0000000000000000       0x2c ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_CheckEvent
+                0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_GetLastEvent
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_GetFlagStatus
+                0x0000000000000000       0x3c ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_ClearFlag
+                0x0000000000000000       0x12 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_GetITStatus
+                0x0000000000000000       0x26 ./Board/Peripheral/src/CH58x_i2c.o
+ .text.I2C_ClearITPendingBit
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_i2c.o
+ .debug_info    0x0000000000000000      0x7a1 ./Board/Peripheral/src/CH58x_i2c.o
+ .debug_abbrev  0x0000000000000000      0x24e ./Board/Peripheral/src/CH58x_i2c.o
+ .debug_loclists
+                0x0000000000000000      0x48a ./Board/Peripheral/src/CH58x_i2c.o
+ .debug_aranges
+                0x0000000000000000       0xf8 ./Board/Peripheral/src/CH58x_i2c.o
+ .debug_rnglists
+                0x0000000000000000      0x14a ./Board/Peripheral/src/CH58x_i2c.o
+ .debug_line    0x0000000000000000      0xcd2 ./Board/Peripheral/src/CH58x_i2c.o
+ .debug_str     0x0000000000000000      0x63b ./Board/Peripheral/src/CH58x_i2c.o
+ .debug_line_str
+                0x0000000000000000      0x323 ./Board/Peripheral/src/CH58x_i2c.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_i2c.o
+ .debug_frame   0x0000000000000000      0x20c ./Board/Peripheral/src/CH58x_i2c.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_i2c.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_lcd.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_lcd.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_lcd.o
+ .text.LCD_Init
+                0x0000000000000000       0x42 ./Board/Peripheral/src/CH58x_lcd.o
+ .debug_info    0x0000000000000000      0x154 ./Board/Peripheral/src/CH58x_lcd.o
+ .debug_abbrev  0x0000000000000000       0x96 ./Board/Peripheral/src/CH58x_lcd.o
+ .debug_loclists
+                0x0000000000000000       0x40 ./Board/Peripheral/src/CH58x_lcd.o
+ .debug_aranges
+                0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_lcd.o
+ .debug_rnglists
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_lcd.o
+ .debug_line    0x0000000000000000       0xf3 ./Board/Peripheral/src/CH58x_lcd.o
+ .debug_str     0x0000000000000000      0x261 ./Board/Peripheral/src/CH58x_lcd.o
+ .debug_line_str
+                0x0000000000000000      0x17e ./Board/Peripheral/src/CH58x_lcd.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_lcd.o
+ .debug_frame   0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_lcd.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_lcd.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_pwm.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_pwm.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_pwm.o
+ .text.PWMX_CycleCfg
+                0x0000000000000000       0x62 ./Board/Peripheral/src/CH58x_pwm.o
+ .rodata.PWMX_CycleCfg
+                0x0000000000000000       0x18 ./Board/Peripheral/src/CH58x_pwm.o
+ .text.PWMX_16bit_CycleCfg
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_pwm.o
+ .text.PWMX_16bit_ACTOUT
+                0x0000000000000000       0x58 ./Board/Peripheral/src/CH58x_pwm.o
+ .text.PWMX_ACTOUT
+                0x0000000000000000       0x4a ./Board/Peripheral/src/CH58x_pwm.o
+ .text.PWMX_AlterOutCfg
+                0x0000000000000000       0x1c ./Board/Peripheral/src/CH58x_pwm.o
+ .debug_info    0x0000000000000000      0x288 ./Board/Peripheral/src/CH58x_pwm.o
+ .debug_abbrev  0x0000000000000000       0xd6 ./Board/Peripheral/src/CH58x_pwm.o
+ .debug_loclists
+                0x0000000000000000      0x191 ./Board/Peripheral/src/CH58x_pwm.o
+ .debug_aranges
+                0x0000000000000000       0x40 ./Board/Peripheral/src/CH58x_pwm.o
+ .debug_rnglists
+                0x0000000000000000       0x3a ./Board/Peripheral/src/CH58x_pwm.o
+ .debug_line    0x0000000000000000      0x408 ./Board/Peripheral/src/CH58x_pwm.o
+ .debug_str     0x0000000000000000      0x2e5 ./Board/Peripheral/src/CH58x_pwm.o
+ .debug_line_str
+                0x0000000000000000      0x317 ./Board/Peripheral/src/CH58x_pwm.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_pwm.o
+ .debug_frame   0x0000000000000000       0x60 ./Board/Peripheral/src/CH58x_pwm.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_pwm.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_pwr.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_pwr.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_pwr.o
+ .text.PWR_DCDCCfg
+                0x0000000000000000      0x112 ./Board/Peripheral/src/CH58x_pwr.o
+ .text.PWR_UnitModCfg
+                0x0000000000000000       0x5a ./Board/Peripheral/src/CH58x_pwr.o
+ .text.PWR_SafeClkCfg
+                0x0000000000000000       0x58 ./Board/Peripheral/src/CH58x_pwr.o
+ .text.PWR_PeriphClkCfg
+                0x0000000000000000       0x50 ./Board/Peripheral/src/CH58x_pwr.o
+ .text.PWR_PeriphWakeUpCfg
+                0x0000000000000000       0xe8 ./Board/Peripheral/src/CH58x_pwr.o
+ .text.PowerMonitor
+                0x0000000000000000       0xec ./Board/Peripheral/src/CH58x_pwr.o
+ .highcode.LowPower_Idle
+                0x0000000000000000       0x40 ./Board/Peripheral/src/CH58x_pwr.o
+ .highcode.LowPower_Halt
+                0x0000000000000000      0x1ee ./Board/Peripheral/src/CH58x_pwr.o
+ .highcode.LowPower_Sleep
+                0x0000000000000000      0x280 ./Board/Peripheral/src/CH58x_pwr.o
+ .highcode.LowPower_Shutdown
+                0x0000000000000000      0x15c ./Board/Peripheral/src/CH58x_pwr.o
+ .highcode.LowPower_Halt_WFE
+                0x0000000000000000      0x126 ./Board/Peripheral/src/CH58x_pwr.o
+ .highcode.LowPower_Sleep_WFE
+                0x0000000000000000      0x19a ./Board/Peripheral/src/CH58x_pwr.o
+ .debug_info    0x0000000000000000     0x16b9 ./Board/Peripheral/src/CH58x_pwr.o
+ .debug_abbrev  0x0000000000000000      0x35c ./Board/Peripheral/src/CH58x_pwr.o
+ .debug_loclists
+                0x0000000000000000      0x74b ./Board/Peripheral/src/CH58x_pwr.o
+ .debug_aranges
+                0x0000000000000000       0x78 ./Board/Peripheral/src/CH58x_pwr.o
+ .debug_rnglists
+                0x0000000000000000      0x18c ./Board/Peripheral/src/CH58x_pwr.o
+ .debug_line    0x0000000000000000     0x257e ./Board/Peripheral/src/CH58x_pwr.o
+ .debug_str     0x0000000000000000      0x7f4 ./Board/Peripheral/src/CH58x_pwr.o
+ .debug_line_str
+                0x0000000000000000      0x347 ./Board/Peripheral/src/CH58x_pwr.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_pwr.o
+ .debug_frame   0x0000000000000000      0x1b4 ./Board/Peripheral/src/CH58x_pwr.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_pwr.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_spi0.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_spi0.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_spi0.o
+ .text.SPI0_MasterRecvByte
+                0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_spi0.o
+ .text.SPI0_MasterRecv
+                0x0000000000000000       0x2c ./Board/Peripheral/src/CH58x_spi0.o
+ .text.SPI0_MasterDMATrans
+                0x0000000000000000       0x30 ./Board/Peripheral/src/CH58x_spi0.o
+ .text.SPI0_MasterDMARecv
+                0x0000000000000000       0x30 ./Board/Peripheral/src/CH58x_spi0.o
+ .text.SPI0_SlaveInit
+                0x0000000000000000       0x18 ./Board/Peripheral/src/CH58x_spi0.o
+ .text.SPI0_SlaveRecvByte
+                0x0000000000000000       0x18 ./Board/Peripheral/src/CH58x_spi0.o
+ .text.SPI0_SlaveSendByte
+                0x0000000000000000       0x1c ./Board/Peripheral/src/CH58x_spi0.o
+ .highcode.SPI0_SlaveRecv
+                0x0000000000000000       0x2a ./Board/Peripheral/src/CH58x_spi0.o
+ .highcode.SPI0_SlaveTrans
+                0x0000000000000000       0x34 ./Board/Peripheral/src/CH58x_spi0.o
+ .text.SPI0_SlaveDMARecv
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_spi0.o
+ .text.SPI0_SlaveDMATrans
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_spi0.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_spi1.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_spi1.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_spi1.o
+ .text.SPI1_MasterDefInit
+                0x0000000000000000       0x26 ./Board/Peripheral/src/CH58x_spi1.o
+ .text.SPI1_CLKCfg
+                0x0000000000000000       0x2a ./Board/Peripheral/src/CH58x_spi1.o
+ .text.SPI1_DataMode
+                0x0000000000000000       0x68 ./Board/Peripheral/src/CH58x_spi1.o
+ .text.SPI1_MasterSendByte
+                0x0000000000000000       0x2a ./Board/Peripheral/src/CH58x_spi1.o
+ .text.SPI1_MasterRecvByte
+                0x0000000000000000       0x2a ./Board/Peripheral/src/CH58x_spi1.o
+ .text.SPI1_MasterTrans
+                0x0000000000000000       0x44 ./Board/Peripheral/src/CH58x_spi1.o
+ .text.SPI1_MasterRecv
+                0x0000000000000000       0x38 ./Board/Peripheral/src/CH58x_spi1.o
+ .debug_info    0x0000000000000000      0x212 ./Board/Peripheral/src/CH58x_spi1.o
+ .debug_abbrev  0x0000000000000000      0x100 ./Board/Peripheral/src/CH58x_spi1.o
+ .debug_loclists
+                0x0000000000000000       0xa0 ./Board/Peripheral/src/CH58x_spi1.o
+ .debug_aranges
+                0x0000000000000000       0x50 ./Board/Peripheral/src/CH58x_spi1.o
+ .debug_rnglists
+                0x0000000000000000       0x4c ./Board/Peripheral/src/CH58x_spi1.o
+ .debug_line    0x0000000000000000      0x4b3 ./Board/Peripheral/src/CH58x_spi1.o
+ .debug_str     0x0000000000000000      0x2cc ./Board/Peripheral/src/CH58x_spi1.o
+ .debug_line_str
+                0x0000000000000000      0x2b0 ./Board/Peripheral/src/CH58x_spi1.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_spi1.o
+ .debug_frame   0x0000000000000000       0x80 ./Board/Peripheral/src/CH58x_spi1.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_spi1.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_sys.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_sys.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_sys.o
+ .highcode.MachineMode_Call_IRQ
+                0x0000000000000000       0x1c ./Board/Peripheral/src/CH58x_sys.o
+ .text.SetPI_func
+                0x0000000000000000        0xa ./Board/Peripheral/src/CH58x_sys.o
+ .highcode.MachineMode_Call
+                0x0000000000000000       0x70 ./Board/Peripheral/src/CH58x_sys.o
+ .text.SYS_EnablePI
+                0x0000000000000000       0x10 ./Board/Peripheral/src/CH58x_sys.o
+ .text.GetSysClock
+                0x0000000000000000       0x74 ./Board/Peripheral/src/CH58x_sys.o
+ .text.SYS_GetInfoSta
+                0x0000000000000000       0x22 ./Board/Peripheral/src/CH58x_sys.o
+ .highcode.SYS_ResetExecute
+                0x0000000000000000       0x5e ./Board/Peripheral/src/CH58x_sys.o
+ .highcode.SYS_DisableAllIrq
+                0x0000000000000000       0x1c ./Board/Peripheral/src/CH58x_sys.o
+ .highcode.SYS_RecoverIrq
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_sys.o
+ .text.SYS_GetSysTickCnt
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_sys.o
+ .text.WWDG_ITCfg
+                0x0000000000000000       0x58 ./Board/Peripheral/src/CH58x_sys.o
+ .text.WWDG_ResetCfg
+                0x0000000000000000       0x58 ./Board/Peripheral/src/CH58x_sys.o
+ .text.WWDG_ClearFlag
+                0x0000000000000000       0x4a ./Board/Peripheral/src/CH58x_sys.o
+ .highcode.HardFault_Handler
+                0x0000000000000000       0x84 ./Board/Peripheral/src/CH58x_sys.o
+ .text._sbrk    0x0000000000000000       0x2c ./Board/Peripheral/src/CH58x_sys.o
+ .highcode.__wrap_memcpy
+                0x0000000000000000        0xa ./Board/Peripheral/src/CH58x_sys.o
+ .text.IWDG_KR_Set
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_sys.o
+ .text.IWDG_PR_Set
+                0x0000000000000000       0x1e ./Board/Peripheral/src/CH58x_sys.o
+ .text.IWDG_RLR_Set
+                0x0000000000000000       0x26 ./Board/Peripheral/src/CH58x_sys.o
+ .text.IWDG_FollowCoreStop
+                0x0000000000000000       0x26 ./Board/Peripheral/src/CH58x_sys.o
+ .text.IWDG_Enable
+                0x0000000000000000       0x7e ./Board/Peripheral/src/CH58x_sys.o
+ .text.IWDG_Feed
+                0x0000000000000000        0xe ./Board/Peripheral/src/CH58x_sys.o
+ .sdata.curbrk.0
+                0x0000000000000000        0x4 ./Board/Peripheral/src/CH58x_sys.o
+ .sbss.gs_machine_mode_func
+                0x0000000000000000        0x4 ./Board/Peripheral/src/CH58x_sys.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer0.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer0.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer0.o
+ .text.TMR0_TimerInit
+                0x0000000000000000       0x10 ./Board/Peripheral/src/CH58x_timer0.o
+ .text.TMR0_EXTSingleCounterInit
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_timer0.o
+ .text.TMR0_PWMInit
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_timer0.o
+ .text.TMR0_CapInit
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_timer0.o
+ .text.TMR0_DMACfg
+                0x0000000000000000       0x28 ./Board/Peripheral/src/CH58x_timer0.o
+ .debug_info    0x0000000000000000      0x270 ./Board/Peripheral/src/CH58x_timer0.o
+ .debug_abbrev  0x0000000000000000       0xd5 ./Board/Peripheral/src/CH58x_timer0.o
+ .debug_loclists
+                0x0000000000000000       0xa8 ./Board/Peripheral/src/CH58x_timer0.o
+ .debug_aranges
+                0x0000000000000000       0x40 ./Board/Peripheral/src/CH58x_timer0.o
+ .debug_rnglists
+                0x0000000000000000       0x3a ./Board/Peripheral/src/CH58x_timer0.o
+ .debug_line    0x0000000000000000      0x27d ./Board/Peripheral/src/CH58x_timer0.o
+ .debug_str     0x0000000000000000      0x32b ./Board/Peripheral/src/CH58x_timer0.o
+ .debug_line_str
+                0x0000000000000000      0x32e ./Board/Peripheral/src/CH58x_timer0.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_timer0.o
+ .debug_frame   0x0000000000000000       0x60 ./Board/Peripheral/src/CH58x_timer0.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_timer0.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer1.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer1.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer1.o
+ .text.TMR1_TimerInit
+                0x0000000000000000       0x18 ./Board/Peripheral/src/CH58x_timer1.o
+ .text.TMR1_EXTSingleCounterInit
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_timer1.o
+ .text.TMR1_PWMInit
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_timer1.o
+ .text.TMR1_CapInit
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_timer1.o
+ .text.TMR1_DMACfg
+                0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_timer1.o
+ .debug_info    0x0000000000000000      0x272 ./Board/Peripheral/src/CH58x_timer1.o
+ .debug_abbrev  0x0000000000000000       0xd5 ./Board/Peripheral/src/CH58x_timer1.o
+ .debug_loclists
+                0x0000000000000000       0xc2 ./Board/Peripheral/src/CH58x_timer1.o
+ .debug_aranges
+                0x0000000000000000       0x40 ./Board/Peripheral/src/CH58x_timer1.o
+ .debug_rnglists
+                0x0000000000000000       0x3a ./Board/Peripheral/src/CH58x_timer1.o
+ .debug_line    0x0000000000000000      0x28d ./Board/Peripheral/src/CH58x_timer1.o
+ .debug_str     0x0000000000000000      0x32b ./Board/Peripheral/src/CH58x_timer1.o
+ .debug_line_str
+                0x0000000000000000      0x32e ./Board/Peripheral/src/CH58x_timer1.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_timer1.o
+ .debug_frame   0x0000000000000000       0x60 ./Board/Peripheral/src/CH58x_timer1.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_timer1.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer2.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer2.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer2.o
+ .text.TMR2_TimerInit
+                0x0000000000000000       0x18 ./Board/Peripheral/src/CH58x_timer2.o
+ .text.TMR2_EXTSingleCounterInit
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_timer2.o
+ .text.TMR2_PWMInit
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_timer2.o
+ .text.TMR2_CapInit
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_timer2.o
+ .text.TMR2_DMACfg
+                0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_timer2.o
+ .debug_info    0x0000000000000000      0x272 ./Board/Peripheral/src/CH58x_timer2.o
+ .debug_abbrev  0x0000000000000000       0xd5 ./Board/Peripheral/src/CH58x_timer2.o
+ .debug_loclists
+                0x0000000000000000       0xc2 ./Board/Peripheral/src/CH58x_timer2.o
+ .debug_aranges
+                0x0000000000000000       0x40 ./Board/Peripheral/src/CH58x_timer2.o
+ .debug_rnglists
+                0x0000000000000000       0x3a ./Board/Peripheral/src/CH58x_timer2.o
+ .debug_line    0x0000000000000000      0x28d ./Board/Peripheral/src/CH58x_timer2.o
+ .debug_str     0x0000000000000000      0x32b ./Board/Peripheral/src/CH58x_timer2.o
+ .debug_line_str
+                0x0000000000000000      0x32e ./Board/Peripheral/src/CH58x_timer2.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_timer2.o
+ .debug_frame   0x0000000000000000       0x60 ./Board/Peripheral/src/CH58x_timer2.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_timer2.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer3.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer3.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_timer3.o
+ .text.TMR3_TimerInit
+                0x0000000000000000       0x18 ./Board/Peripheral/src/CH58x_timer3.o
+ .text.TMR3_EXTSingleCounterInit
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_timer3.o
+ .text.TMR3_PWMInit
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_timer3.o
+ .text.TMR3_CapInit
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_timer3.o
+ .text.TMR3_DMACfg
+                0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_timer3.o
+ .debug_info    0x0000000000000000      0x272 ./Board/Peripheral/src/CH58x_timer3.o
+ .debug_abbrev  0x0000000000000000       0xd5 ./Board/Peripheral/src/CH58x_timer3.o
+ .debug_loclists
+                0x0000000000000000       0xc2 ./Board/Peripheral/src/CH58x_timer3.o
+ .debug_aranges
+                0x0000000000000000       0x40 ./Board/Peripheral/src/CH58x_timer3.o
+ .debug_rnglists
+                0x0000000000000000       0x3a ./Board/Peripheral/src/CH58x_timer3.o
+ .debug_line    0x0000000000000000      0x28d ./Board/Peripheral/src/CH58x_timer3.o
+ .debug_str     0x0000000000000000      0x32b ./Board/Peripheral/src/CH58x_timer3.o
+ .debug_line_str
+                0x0000000000000000      0x32e ./Board/Peripheral/src/CH58x_timer3.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_timer3.o
+ .debug_frame   0x0000000000000000       0x60 ./Board/Peripheral/src/CH58x_timer3.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_timer3.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart0.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart0.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart0.o
+ .text.UART0_BaudRateCfg
+                0x0000000000000000       0x34 ./Board/Peripheral/src/CH58x_uart0.o
+ .text.UART0_DefInit
+                0x0000000000000000       0x30 ./Board/Peripheral/src/CH58x_uart0.o
+ .text.UART0_ByteTrigCfg
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_uart0.o
+ .text.UART0_INTCfg
+                0x0000000000000000       0x1e ./Board/Peripheral/src/CH58x_uart0.o
+ .text.UART0_Reset
+                0x0000000000000000        0xc ./Board/Peripheral/src/CH58x_uart0.o
+ .text.UART0_SendString
+                0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_uart0.o
+ .text.UART0_RecvString
+                0x0000000000000000       0x1c ./Board/Peripheral/src/CH58x_uart0.o
+ .debug_info    0x0000000000000000      0x285 ./Board/Peripheral/src/CH58x_uart0.o
+ .debug_abbrev  0x0000000000000000      0x14c ./Board/Peripheral/src/CH58x_uart0.o
+ .debug_loclists
+                0x0000000000000000      0x174 ./Board/Peripheral/src/CH58x_uart0.o
+ .debug_aranges
+                0x0000000000000000       0x50 ./Board/Peripheral/src/CH58x_uart0.o
+ .debug_rnglists
+                0x0000000000000000       0x4c ./Board/Peripheral/src/CH58x_uart0.o
+ .debug_line    0x0000000000000000      0x373 ./Board/Peripheral/src/CH58x_uart0.o
+ .debug_str     0x0000000000000000      0x2e4 ./Board/Peripheral/src/CH58x_uart0.o
+ .debug_line_str
+                0x0000000000000000      0x32a ./Board/Peripheral/src/CH58x_uart0.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_uart0.o
+ .debug_frame   0x0000000000000000       0x9c ./Board/Peripheral/src/CH58x_uart0.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_uart0.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart1.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart1.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart1.o
+ .text.UART1_BaudRateCfg
+                0x0000000000000000       0x36 ./Board/Peripheral/src/CH58x_uart1.o
+ .text.UART1_DefInit
+                0x0000000000000000       0x38 ./Board/Peripheral/src/CH58x_uart1.o
+ .text.UART1_ByteTrigCfg
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_uart1.o
+ .text.UART1_INTCfg
+                0x0000000000000000       0x28 ./Board/Peripheral/src/CH58x_uart1.o
+ .text.UART1_Reset
+                0x0000000000000000        0xe ./Board/Peripheral/src/CH58x_uart1.o
+ .text.UART1_SendString
+                0x0000000000000000       0x24 ./Board/Peripheral/src/CH58x_uart1.o
+ .text.UART1_RecvString
+                0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_uart1.o
+ .debug_info    0x0000000000000000      0x285 ./Board/Peripheral/src/CH58x_uart1.o
+ .debug_abbrev  0x0000000000000000      0x14c ./Board/Peripheral/src/CH58x_uart1.o
+ .debug_loclists
+                0x0000000000000000      0x174 ./Board/Peripheral/src/CH58x_uart1.o
+ .debug_aranges
+                0x0000000000000000       0x50 ./Board/Peripheral/src/CH58x_uart1.o
+ .debug_rnglists
+                0x0000000000000000       0x4c ./Board/Peripheral/src/CH58x_uart1.o
+ .debug_line    0x0000000000000000      0x373 ./Board/Peripheral/src/CH58x_uart1.o
+ .debug_str     0x0000000000000000      0x2e4 ./Board/Peripheral/src/CH58x_uart1.o
+ .debug_line_str
+                0x0000000000000000      0x32a ./Board/Peripheral/src/CH58x_uart1.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_uart1.o
+ .debug_frame   0x0000000000000000       0x9c ./Board/Peripheral/src/CH58x_uart1.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_uart1.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart2.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart2.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart2.o
+ .text.UART2_BaudRateCfg
+                0x0000000000000000       0x36 ./Board/Peripheral/src/CH58x_uart2.o
+ .text.UART2_DefInit
+                0x0000000000000000       0x38 ./Board/Peripheral/src/CH58x_uart2.o
+ .text.UART2_ByteTrigCfg
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_uart2.o
+ .text.UART2_INTCfg
+                0x0000000000000000       0x28 ./Board/Peripheral/src/CH58x_uart2.o
+ .text.UART2_Reset
+                0x0000000000000000        0xe ./Board/Peripheral/src/CH58x_uart2.o
+ .text.UART2_SendString
+                0x0000000000000000       0x24 ./Board/Peripheral/src/CH58x_uart2.o
+ .text.UART2_RecvString
+                0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_uart2.o
+ .debug_info    0x0000000000000000      0x285 ./Board/Peripheral/src/CH58x_uart2.o
+ .debug_abbrev  0x0000000000000000      0x14c ./Board/Peripheral/src/CH58x_uart2.o
+ .debug_loclists
+                0x0000000000000000      0x174 ./Board/Peripheral/src/CH58x_uart2.o
+ .debug_aranges
+                0x0000000000000000       0x50 ./Board/Peripheral/src/CH58x_uart2.o
+ .debug_rnglists
+                0x0000000000000000       0x4c ./Board/Peripheral/src/CH58x_uart2.o
+ .debug_line    0x0000000000000000      0x373 ./Board/Peripheral/src/CH58x_uart2.o
+ .debug_str     0x0000000000000000      0x2e4 ./Board/Peripheral/src/CH58x_uart2.o
+ .debug_line_str
+                0x0000000000000000      0x32a ./Board/Peripheral/src/CH58x_uart2.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_uart2.o
+ .debug_frame   0x0000000000000000       0x9c ./Board/Peripheral/src/CH58x_uart2.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_uart2.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart3.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart3.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_uart3.o
+ .text.UART3_BaudRateCfg
+                0x0000000000000000       0x36 ./Board/Peripheral/src/CH58x_uart3.o
+ .text.UART3_DefInit
+                0x0000000000000000       0x38 ./Board/Peripheral/src/CH58x_uart3.o
+ .text.UART3_ByteTrigCfg
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_uart3.o
+ .text.UART3_INTCfg
+                0x0000000000000000       0x28 ./Board/Peripheral/src/CH58x_uart3.o
+ .text.UART3_Reset
+                0x0000000000000000        0xe ./Board/Peripheral/src/CH58x_uart3.o
+ .text.UART3_SendString
+                0x0000000000000000       0x24 ./Board/Peripheral/src/CH58x_uart3.o
+ .text.UART3_RecvString
+                0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_uart3.o
+ .debug_info    0x0000000000000000      0x285 ./Board/Peripheral/src/CH58x_uart3.o
+ .debug_abbrev  0x0000000000000000      0x14c ./Board/Peripheral/src/CH58x_uart3.o
+ .debug_loclists
+                0x0000000000000000      0x174 ./Board/Peripheral/src/CH58x_uart3.o
+ .debug_aranges
+                0x0000000000000000       0x50 ./Board/Peripheral/src/CH58x_uart3.o
+ .debug_rnglists
+                0x0000000000000000       0x4c ./Board/Peripheral/src/CH58x_uart3.o
+ .debug_line    0x0000000000000000      0x373 ./Board/Peripheral/src/CH58x_uart3.o
+ .debug_str     0x0000000000000000      0x2e4 ./Board/Peripheral/src/CH58x_uart3.o
+ .debug_line_str
+                0x0000000000000000      0x32a ./Board/Peripheral/src/CH58x_uart3.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_uart3.o
+ .debug_frame   0x0000000000000000       0x9c ./Board/Peripheral/src/CH58x_uart3.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_uart3.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_usbdev.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_usbdev.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_usbdev.o
+ .text.USB_DeviceInit
+                0x0000000000000000       0x76 ./Board/Peripheral/src/CH58x_usbdev.o
+ .text.DevEP1_IN_Deal
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_usbdev.o
+ .text.DevEP2_IN_Deal
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_usbdev.o
+ .text.DevEP3_IN_Deal
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_usbdev.o
+ .text.DevEP4_IN_Deal
+                0x0000000000000000       0x16 ./Board/Peripheral/src/CH58x_usbdev.o
+ .sbss.pEP3_RAM_Addr
+                0x0000000000000000        0x4 ./Board/Peripheral/src/CH58x_usbdev.o
+ .sbss.pEP2_RAM_Addr
+                0x0000000000000000        0x4 ./Board/Peripheral/src/CH58x_usbdev.o
+ .sbss.pEP1_RAM_Addr
+                0x0000000000000000        0x4 ./Board/Peripheral/src/CH58x_usbdev.o
+ .sbss.pEP0_RAM_Addr
+                0x0000000000000000        0x4 ./Board/Peripheral/src/CH58x_usbdev.o
+ .debug_info    0x0000000000000000      0x1d1 ./Board/Peripheral/src/CH58x_usbdev.o
+ .debug_abbrev  0x0000000000000000       0xb9 ./Board/Peripheral/src/CH58x_usbdev.o
+ .debug_aranges
+                0x0000000000000000       0x40 ./Board/Peripheral/src/CH58x_usbdev.o
+ .debug_rnglists
+                0x0000000000000000       0x3a ./Board/Peripheral/src/CH58x_usbdev.o
+ .debug_line    0x0000000000000000      0x2ef ./Board/Peripheral/src/CH58x_usbdev.o
+ .debug_str     0x0000000000000000      0x267 ./Board/Peripheral/src/CH58x_usbdev.o
+ .debug_line_str
+                0x0000000000000000      0x2b9 ./Board/Peripheral/src/CH58x_usbdev.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_usbdev.o
+ .debug_frame   0x0000000000000000       0x60 ./Board/Peripheral/src/CH58x_usbdev.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_usbdev.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.SetUsbSpeed.part.0
+                0x0000000000000000       0x1a ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.DisableRootHubPort
+                0x0000000000000000        0xa ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.AnalyzeRootHub
+                0x0000000000000000       0x58 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.SetHostUsbAddr
+                0x0000000000000000       0x14 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.SetUsbSpeed
+                0x0000000000000000       0x18 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.ResetRootHubPort
+                0x0000000000000000       0x64 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.EnableRootHubPort
+                0x0000000000000000       0x46 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.SelectHubPort
+                0x0000000000000000       0x7e ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.WaitUSB_Interrupt
+                0x0000000000000000       0x28 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.USBHostTransact
+                0x0000000000000000      0x164 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.HostCtrlTransfer
+                0x0000000000000000      0x1ec ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.CopySetupReqPkg
+                0x0000000000000000       0x20 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.CtrlGetDeviceDescr
+                0x0000000000000000       0x54 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.CtrlGetConfigDescr
+                0x0000000000000000       0x80 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.CtrlSetUsbAddress
+                0x0000000000000000       0x58 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.CtrlSetUsbConfig
+                0x0000000000000000       0x38 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.CtrlClearEndpStall
+                0x0000000000000000       0x38 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.CtrlSetUsbInterface
+                0x0000000000000000       0x38 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text.USB_HostInit
+                0x0000000000000000       0x76 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .srodata.SetupClrEndpStall
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .srodata.SetupSetUsbInterface
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .srodata.SetupSetUsbConfig
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .srodata.SetupSetUsbAddr
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .srodata.SetupGetCfgDescr
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .srodata.SetupGetDevDescr
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .sbss.pHOST_TX_RAM_Addr
+                0x0000000000000000        0x4 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .sbss.pHOST_RX_RAM_Addr
+                0x0000000000000000        0x4 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .bss.DevOnHubPort
+                0x0000000000000000       0x30 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .bss.ThisUsbDev
+                0x0000000000000000        0xe ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .sbss.FoundNewDev
+                0x0000000000000000        0x1 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .sbss.UsbDevEndp0Size
+                0x0000000000000000        0x1 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .debug_info    0x0000000000000000      0xcc2 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .debug_abbrev  0x0000000000000000      0x371 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .debug_loclists
+                0x0000000000000000      0x597 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .debug_aranges
+                0x0000000000000000       0xb0 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .debug_rnglists
+                0x0000000000000000       0xd4 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .debug_line    0x0000000000000000     0x12d8 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .debug_str     0x0000000000000000      0x686 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .debug_line_str
+                0x0000000000000000      0x2d5 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .debug_frame   0x0000000000000000      0x270 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_usbhostBase.o
+ .text          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .data          0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .bss           0x0000000000000000        0x0 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.AnalyzeHidIntEndp
+                0x0000000000000000       0xae ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.AnalyzeBulkEndp
+                0x0000000000000000       0xbe ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.SearchTypeDevice
+                0x0000000000000000       0x6a ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.SETorOFFNumLock
+                0x0000000000000000       0x70 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.CtrlGetHIDDeviceReport
+                0x0000000000000000       0x80 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.CtrlGetHubDescr
+                0x0000000000000000       0x3a ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.HubGetPortStatus
+                0x0000000000000000       0x52 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.HubSetPortFeature
+                0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.InitRootDevice
+                0x0000000000000000      0x22a ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.HubClearPortFeature
+                0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.InitDevOnHub
+                0x0000000000000000      0x1f6 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.EnumHubPort
+                0x0000000000000000      0x1aa ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text.EnumAllHubPort
+                0x0000000000000000       0x44 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .bss.Com_Buffer
+                0x0000000000000000       0x80 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .srodata.SetupGetHubDescr
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .srodata.SetupGetHIDDevReport
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .srodata.SetupSetHIDIdle
+                0x0000000000000000        0x8 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .debug_info    0x0000000000000000     0x1052 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .debug_abbrev  0x0000000000000000      0x31b ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .debug_loclists
+                0x0000000000000000      0x73d ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .debug_aranges
+                0x0000000000000000       0x80 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .debug_rnglists
+                0x0000000000000000       0x95 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .debug_line    0x0000000000000000     0x1868 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .debug_str     0x0000000000000000      0x87c ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .debug_line_str
+                0x0000000000000000      0x401 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .comment       0x0000000000000000       0x32 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .debug_frame   0x0000000000000000      0x1bc ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Board/Peripheral/src/CH58x_usbhostClass.o
+ .text          0x0000000000000000        0x0 d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+ .data          0x0000000000000000        0x0 d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+ .bss           0x0000000000000000        0x0 d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+ .highcode.FLASH_ROM_BEG
+                0x0000000000000000       0x12 d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+ .highcode.FLASH_ROM_END
+                0x0000000000000000        0xe d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+ .highcode.FLASH_ROM_IN
+                0x0000000000000000        0xe d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+ .highcode.FLASH_ROM_OUT
+                0x0000000000000000        0xe d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+ .highcode.FLASH_ROM_ADDR
+                0x0000000000000000       0x60 d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+ .highcode.FLASH_ROM_WAIT
+                0x0000000000000000       0x56 d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+ .highcode.FLASH_EEPROM_CMD
+                0x0000000000000000      0x396 d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+ .comment       0x0000000000000000       0x34 d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a(ISP585.o)
+ .text          0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_divdi3.o)
+ .data          0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_divdi3.o)
+ .bss           0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_divdi3.o)
+ .text.__divdi3
+                0x0000000000000000      0x3da d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_divdi3.o)
+ .comment       0x0000000000000000       0x32 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_divdi3.o)
+ .eh_frame      0x0000000000000000       0x28 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_divdi3.o)
+ .riscv.attributes
+                0x0000000000000000       0x51 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_divdi3.o)
+ .text          0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_clz.o)
+ .data          0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_clz.o)
+ .bss           0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_clz.o)
+ .rodata.__clz_tab
+                0x0000000000000000      0x100 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_clz.o)
+ .comment       0x0000000000000000       0x32 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_clz.o)
+ .riscv.attributes
+                0x0000000000000000       0x51 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_clz.o)
+ .data          0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-memset.o)
+ .bss           0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-memset.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x0000000000000000 0x0000000000070000 xr
+RAM              0x0000000020000000 0x0000000000020000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD ./User/main.o
+LOAD ./Rlcd/board_touch_reserved.o
+LOAD ./Rlcd/rlcd_demo.o
+LOAD ./Rlcd/rlcd_font.o
+LOAD ./Rlcd/st7305.o
+LOAD ./Board/Startup/startup_CH585.o
+LOAD ./Board/Peripheral/src/CH58x_adc.o
+LOAD ./Board/Peripheral/src/CH58x_clk.o
+LOAD ./Board/Peripheral/src/CH58x_flash.o
+LOAD ./Board/Peripheral/src/CH58x_gpio.o
+LOAD ./Board/Peripheral/src/CH58x_i2c.o
+LOAD ./Board/Peripheral/src/CH58x_lcd.o
+LOAD ./Board/Peripheral/src/CH58x_pwm.o
+LOAD ./Board/Peripheral/src/CH58x_pwr.o
+LOAD ./Board/Peripheral/src/CH58x_spi0.o
+LOAD ./Board/Peripheral/src/CH58x_spi1.o
+LOAD ./Board/Peripheral/src/CH58x_sys.o
+LOAD ./Board/Peripheral/src/CH58x_timer0.o
+LOAD ./Board/Peripheral/src/CH58x_timer1.o
+LOAD ./Board/Peripheral/src/CH58x_timer2.o
+LOAD ./Board/Peripheral/src/CH58x_timer3.o
+LOAD ./Board/Peripheral/src/CH58x_uart0.o
+LOAD ./Board/Peripheral/src/CH58x_uart1.o
+LOAD ./Board/Peripheral/src/CH58x_uart2.o
+LOAD ./Board/Peripheral/src/CH58x_uart3.o
+LOAD ./Board/Peripheral/src/CH58x_usbdev.o
+LOAD ./Board/Peripheral/src/CH58x_usbhostBase.o
+LOAD ./Board/Peripheral/src/CH58x_usbhostClass.o
+LOAD d:\Studio\高速数据屏幕总线\61-Github\4_2rlcd_hub_demo\Firmware\4_2rlcd_hubui_demo\Board\Peripheral\libISP585.a
+LOAD d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libm_nano.a
+LOAD d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a
+LOAD d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a
+LOAD d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libc_nano.a
+LOAD d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a
+START GROUP
+LOAD d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a
+LOAD d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libc_nano.a
+LOAD d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libnosys.a
+END GROUP
+START GROUP
+LOAD d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a
+LOAD d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libc_nano.a
+LOAD d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libnosys.a
+END GROUP
+
+.init           0x0000000000000000        0x4
+                0x0000000000000000                _sinit = .
+                0x0000000000000000                . = ALIGN (0x4)
+ *(SORT_NONE(.init))
+ .init          0x0000000000000000        0x4 ./Board/Startup/startup_CH585.o
+                0x0000000000000000                _start
+                0x0000000000000004                . = ALIGN (0x4)
+                0x0000000000000004                _einit = .
+
+.highcode_initlalign
+                0x0000000000000004        0x0
+                0x0000000000000004                . = ALIGN (0x4)
+                0x0000000000000004                PROVIDE (_highcode_init_lma = .)
+
+.highcode_init  0x0000000020000000      0x1fc load address 0x0000000000000004
+                0x0000000020000000                PROVIDE (_highcode_init_vma_start = .)
+                0x0000000020000000                . = ALIGN (0x400)
+ *(.vector)
+ .vector        0x0000000020000000       0xa0 ./Board/Startup/startup_CH585.o
+                0x0000000020000000                _vector_base
+ *(SORT_NONE(.vector_handler))
+ .vector_handler
+                0x00000000200000a0        0x2 ./Board/Startup/startup_CH585.o
+                0x00000000200000a0                NFC_IRQHandler
+                0x00000000200000a0                HardFault_Handler
+                0x00000000200000a0                GPIOB_IRQHandler
+                0x00000000200000a0                GPIOA_IRQHandler
+                0x00000000200000a0                SysTick_Handler
+                0x00000000200000a0                NMI_Handler
+                0x00000000200000a0                UART1_IRQHandler
+                0x00000000200000a0                UART0_IRQHandler
+                0x00000000200000a0                BB_IRQHandler
+                0x00000000200000a0                Break_Point_Handler
+                0x00000000200000a0                TMR0_IRQHandler
+                0x00000000200000a0                Ecall_M_Mode_Handler
+                0x00000000200000a0                RTC_IRQHandler
+                0x00000000200000a0                LED_IRQHandler
+                0x00000000200000a0                UART2_IRQHandler
+                0x00000000200000a0                ADC_IRQHandler
+                0x00000000200000a0                TMR2_IRQHandler
+                0x00000000200000a0                USB_IRQHandler
+                0x00000000200000a0                I2C_IRQHandler
+                0x00000000200000a0                LLE_IRQHandler
+                0x00000000200000a0                WDOG_BAT_IRQHandler
+                0x00000000200000a0                Ecall_U_Mode_Handler
+                0x00000000200000a0                TMR3_IRQHandler
+                0x00000000200000a0                SW_Handler
+                0x00000000200000a0                SPI0_IRQHandler
+                0x00000000200000a0                USB2_HOST_IRQHandler
+                0x00000000200000a0                PWMX_SPI1_IRQHandler
+                0x00000000200000a0                UART3_IRQHandler
+                0x00000000200000a0                USB2_DEVICE_IRQHandler
+                0x00000000200000a0                TMR1_IRQHandler
+ *(.highcode_init)
+ .highcode_init
+                0x00000000200000a2       0xaa ./Board/Startup/startup_CH585.o
+ .highcode_init
+                0x000000002000014c       0xae ./Board/Peripheral/src/CH58x_sys.o
+                0x000000002000014c                highcode_init
+ *(.highcode_init.*)
+                0x00000000200001fc                . = ALIGN (0x4)
+ *fill*         0x00000000200001fa        0x2 
+                0x00000000200001fc                PROVIDE (_highcode_init_vma_end = .)
+
+.highcodelalign
+                0x0000000000000200        0x0
+                0x0000000000000200                . = ALIGN (0x4)
+                0x0000000000000200                PROVIDE (_highcode_lma = .)
+
+.highcode       0x00000000200001fc      0x1e0 load address 0x0000000000000200
+                0x00000000200001fc                . = ALIGN (0x4)
+                0x00000000200001fc                PROVIDE (_highcode_vma_start = .)
+ *(.highcode)
+ *(.highcode.*)
+ .highcode.SetSysClock
+                0x00000000200001fc      0x1ac ./Board/Peripheral/src/CH58x_sys.o
+                0x00000000200001fc                SetSysClock
+ .highcode.mDelayuS
+                0x00000000200003a8       0x16 ./Board/Peripheral/src/CH58x_sys.o
+                0x00000000200003a8                mDelayuS
+ .highcode.mDelaymS
+                0x00000000200003be       0x1e ./Board/Peripheral/src/CH58x_sys.o
+                0x00000000200003be                mDelaymS
+ *(.highcode_lp)
+ *(.highcode_lp.*)
+                0x00000000200003dc                . = ALIGN (0x4)
+ *fill*         0x00000000200003dc        0x0 
+                0x00000000200003dc                PROVIDE (_highcode_vma_end = .)
+
+.text           0x00000000000003e0     0x4170
+                0x00000000000003e0                . = ALIGN (0x4)
+ *(SORT_NONE(.handle_reset))
+ .handle_reset  0x00000000000003e0       0x42 ./Board/Startup/startup_CH585.o
+                0x00000000000003e0                handle_reset
+ *(.text)
+ .text          0x0000000000000422       0x10 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-memset.o)
+                0x0000000000000422                memset
+ *(.text.*)
+ .text.startup.main
+                0x0000000000000432       0x32 ./User/main.o
+                0x0000000000000432                main
+ .text.Board_TouchReservedInit
+                0x0000000000000464        0x2 ./Rlcd/board_touch_reserved.o
+                0x0000000000000464                Board_TouchReservedInit
+ .text.connected
+                0x0000000000000466       0x20 ./Rlcd/rlcd_demo.o
+ .text.update_data
+                0x0000000000000486       0xb0 ./Rlcd/rlcd_demo.o
+ .text.codepoint
+                0x0000000000000536       0x56 ./Rlcd/rlcd_demo.o
+ .text.text_width
+                0x000000000000058c       0x64 ./Rlcd/rlcd_demo.o
+ .text.inside   0x00000000000005f0       0xa8 ./Rlcd/rlcd_demo.o
+ .text.card     0x0000000000000698       0xae ./Rlcd/rlcd_demo.o
+ .text.text     0x0000000000000746       0xce ./Rlcd/rlcd_demo.o
+ .text.right    0x0000000000000814       0x24 ./Rlcd/rlcd_demo.o
+ .text.rate     0x0000000000000838      0x10c ./Rlcd/rlcd_demo.o
+ .text.field    0x0000000000000944       0x2c ./Rlcd/rlcd_demo.o
+ .text.port_heading
+                0x0000000000000970      0x2c6 ./Rlcd/rlcd_demo.o
+ .text.center.constprop.0
+                0x0000000000000c36       0x32 ./Rlcd/rlcd_demo.o
+ .text.RlcdDemo_Render
+                0x0000000000000c68      0x46a ./Rlcd/rlcd_demo.o
+                0x0000000000000c68                RlcdDemo_Render
+ .text.RlcdDemo_Init
+                0x00000000000010d2       0x28 ./Rlcd/rlcd_demo.o
+                0x00000000000010d2                RlcdDemo_Init
+ .text.RlcdDemo_SetPage
+                0x00000000000010fa       0x12 ./Rlcd/rlcd_demo.o
+                0x00000000000010fa                RlcdDemo_SetPage
+ .text.RlcdDemo_NextPage
+                0x000000000000110c        0xe ./Rlcd/rlcd_demo.o
+                0x000000000000110c                RlcdDemo_NextPage
+ .text.RlcdDemo_Tick1s
+                0x000000000000111a       0x70 ./Rlcd/rlcd_demo.o
+                0x000000000000111a                RlcdDemo_Tick1s
+ .text.lcd_write_data
+                0x000000000000118a       0x3a ./Rlcd/st7305.o
+ .text.lcd_write_parameter
+                0x00000000000011c4       0x2e ./Rlcd/st7305.o
+ .text.lcd_write_command
+                0x00000000000011f2       0x2e ./Rlcd/st7305.o
+ .text.ST7305_Fill
+                0x0000000000001220       0x14 ./Rlcd/st7305.o
+                0x0000000000001220                ST7305_Fill
+ .text.ST7305_Clear
+                0x0000000000001234        0x4 ./Rlcd/st7305.o
+                0x0000000000001234                ST7305_Clear
+ .text.ST7305_DrawPixel
+                0x0000000000001238       0x5a ./Rlcd/st7305.o
+                0x0000000000001238                ST7305_DrawPixel
+ .text.ST7305_FillRect
+                0x0000000000001292       0x92 ./Rlcd/st7305.o
+                0x0000000000001292                ST7305_FillRect
+ .text.ST7305_Flush
+                0x0000000000001324       0xa6 ./Rlcd/st7305.o
+                0x0000000000001324                ST7305_Flush
+ .text.ST7305_Init
+                0x00000000000013ca      0x2ba ./Rlcd/st7305.o
+                0x00000000000013ca                ST7305_Init
+ .text.HSECFG_Capacitance
+                0x0000000000001684       0x50 ./Board/Peripheral/src/CH58x_clk.o
+                0x0000000000001684                HSECFG_Capacitance
+ .text.GPIOA_ModeCfg
+                0x00000000000016d4       0x82 ./Board/Peripheral/src/CH58x_gpio.o
+                0x00000000000016d4                GPIOA_ModeCfg
+ .text.SPI0_MasterDefInit
+                0x0000000000001756       0x24 ./Board/Peripheral/src/CH58x_spi0.o
+                0x0000000000001756                SPI0_MasterDefInit
+ .text.SPI0_CLKCfg
+                0x000000000000177a       0x22 ./Board/Peripheral/src/CH58x_spi0.o
+                0x000000000000177a                SPI0_CLKCfg
+ .text.SPI0_DataMode
+                0x000000000000179c       0x56 ./Board/Peripheral/src/CH58x_spi0.o
+                0x000000000000179c                SPI0_DataMode
+ .text.SPI0_MasterSendByte
+                0x00000000000017f2       0x20 ./Board/Peripheral/src/CH58x_spi0.o
+                0x00000000000017f2                SPI0_MasterSendByte
+ .text.SPI0_MasterTrans
+                0x0000000000001812       0x36 ./Board/Peripheral/src/CH58x_spi0.o
+                0x0000000000001812                SPI0_MasterTrans
+ *(.rodata)
+ *(.rodata*)
+ *fill*         0x0000000000001848        0x0 
+ .rodata.rate.str1.4
+                0x0000000000001848        0x8 ./Rlcd/rlcd_demo.o
+ .rodata.port_heading.str1.4
+                0x0000000000001850        0x4 ./Rlcd/rlcd_demo.o
+ .rodata.RlcdDemo_Render.str1.4
+                0x0000000000001854      0x11b ./Rlcd/rlcd_demo.o
+ *fill*         0x000000000000196f        0x1 
+ .rodata.str1.4
+                0x0000000000001970       0x73 ./Rlcd/rlcd_demo.o
+ *fill*         0x00000000000019e3        0x1 
+ .rodata.titles.0
+                0x00000000000019e4        0xc ./Rlcd/rlcd_demo.o
+ .rodata.wave   0x00000000000019f0       0x10 ./Rlcd/rlcd_demo.o
+ .rodata.ports  0x0000000000001a00       0x54 ./Rlcd/rlcd_demo.o
+ .rodata.protocol
+                0x0000000000001a54       0x1c ./Rlcd/rlcd_demo.o
+ .rodata.base_up
+                0x0000000000001a70        0xe ./Rlcd/rlcd_demo.o
+ *fill*         0x0000000000001a7e        0x2 
+ .rodata.base_down
+                0x0000000000001a80        0xe ./Rlcd/rlcd_demo.o
+ *fill*         0x0000000000001a8e        0x2 
+ .rodata.rlcd_glyphs
+                0x0000000000001a90     0x2aa0 ./Rlcd/rlcd_font.o
+                0x0000000000001a90                rlcd_glyphs
+ .rodata.b3_data.2
+                0x0000000000004530        0xa ./Rlcd/st7305.o
+ *fill*         0x000000000000453a        0x2 
+ .rodata.GPIOA_ModeCfg
+                0x000000000000453c       0x14 ./Board/Peripheral/src/CH58x_gpio.o
+ *(.sdata2.*)
+ *(.glue_7)
+ *(.glue_7t)
+ *(.gnu.linkonce.t.*)
+                0x0000000000004550                . = ALIGN (0x4)
+
+.fini           0x0000000000004550        0x0
+ *(SORT_NONE(.fini))
+                0x0000000000004550                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_etext = .)
+                [!provide]                        PROVIDE (_eitcm = .)
+
+.preinit_array  0x0000000000004550        0x0
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x0000000000004550        0x0
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
+ *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
+                [!provide]                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x0000000000004550        0x0
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
+ *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+
+.ctors
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+
+.dtors
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+
+.dlalign        0x0000000000004550        0x0
+                0x0000000000004550                . = ALIGN (0x4)
+                0x0000000000004550                PROVIDE (_data_lma = .)
+
+.data           0x00000000200003dc       0x14 load address 0x0000000000004550
+                0x00000000200003dc                . = ALIGN (0x4)
+                0x00000000200003dc                PROVIDE (_data_vma = .)
+ *(.gnu.linkonce.r.*)
+ *(.data .data.*)
+ *(.gnu.linkonce.d.*)
+                0x00000000200003e0                . = ALIGN (0x8)
+ *fill*         0x00000000200003dc        0x4 
+                0x0000000020000be0                PROVIDE (__global_pointer$ = (. + 0x800))
+ *(.sdata .sdata.*)
+ *(.gnu.linkonce.s.*)
+                0x00000000200003e0                . = ALIGN (0x8)
+ *(.srodata.cst16)
+ *(.srodata.cst8)
+ *(.srodata.cst4)
+ *(.srodata.cst2)
+ *(.srodata .srodata.*)
+ .srodata.rlcd_glyph_count
+                0x00000000200003e0        0x4 ./Rlcd/rlcd_font.o
+                0x00000000200003e0                rlcd_glyph_count
+ .srodata.gate_data.0
+                0x00000000200003e4        0x3 ./Rlcd/st7305.o
+ *fill*         0x00000000200003e7        0x1 
+ .srodata.b4_data.1
+                0x00000000200003e8        0x8 ./Rlcd/st7305.o
+                0x00000000200003f0                . = ALIGN (0x4)
+                0x00000000200003f0                PROVIDE (_edata = .)
+
+.rela.dyn       0x00000000200003f0        0x0 load address 0x0000000000004564
+ .rela.init     0x00000000200003f0        0x0 ./User/main.o
+ .rela.vector   0x00000000200003f0        0x0 ./User/main.o
+ .rela.handle_reset
+                0x00000000200003f0        0x0 ./User/main.o
+ .rela.highcode_init
+                0x00000000200003f0        0x0 ./User/main.o
+
+.bss            0x00000000200003f0     0x3ae0 load address 0x0000000000004564
+                0x00000000200003f0                . = ALIGN (0x4)
+                0x00000000200003f0                PROVIDE (_sbss = .)
+ *(.sbss*)
+ .sbss.animation
+                0x00000000200003f0        0x1 ./Rlcd/rlcd_demo.o
+ .sbss.auto_cycle
+                0x00000000200003f1        0x1 ./Rlcd/rlcd_demo.o
+ .sbss.phase    0x00000000200003f2        0x1 ./Rlcd/rlcd_demo.o
+ .sbss.seconds  0x00000000200003f3        0x1 ./Rlcd/rlcd_demo.o
+ .sbss.scene    0x00000000200003f4        0x4 ./Rlcd/rlcd_demo.o
+ .sbss.page     0x00000000200003f8        0x4 ./Rlcd/rlcd_demo.o
+ .sbss.chip_info
+                0x00000000200003fc        0x4 ./Board/Peripheral/src/CH58x_sys.o
+                0x00000000200003fc                chip_info
+ *(.gnu.linkonce.sb.*)
+ *(.bss*)
+ .bss.up        0x0000000020000400       0x1c ./Rlcd/rlcd_demo.o
+ .bss.down      0x000000002000041c       0x1c ./Rlcd/rlcd_demo.o
+ .bss.g_framebuffer
+                0x0000000020000438     0x3a98 ./Rlcd/st7305.o
+ *(.gnu.linkonce.b.*)
+ *(COMMON*)
+                0x0000000020003ed0                . = ALIGN (0x4)
+                0x0000000020003ed0                PROVIDE (_ebss = .)
+                0x0000000020003ed0                PROVIDE (_end = _ebss)
+                [!provide]                        PROVIDE (end = .)
+
+.stack          0x0000000020020000        0x0
+                0x0000000020020000                . = ALIGN (0x4)
+                0x0000000020020000                PROVIDE (_eusrstack = .)
+OUTPUT(4_2rlcd_hubui_demo.elf elf32-littleriscv)
+
+.debug_info     0x0000000000000000     0x59af
+ .debug_info    0x0000000000000000      0x28e ./User/main.o
+ .debug_info    0x000000000000028e       0x39 ./Rlcd/board_touch_reserved.o
+ .debug_info    0x00000000000002c7     0x1928 ./Rlcd/rlcd_demo.o
+ .debug_info    0x0000000000001bef      0x141 ./Rlcd/rlcd_font.o
+ .debug_info    0x0000000000001d30     0x109b ./Rlcd/st7305.o
+ .debug_info    0x0000000000002dcb       0x23 ./Board/Startup/startup_CH585.o
+ .debug_info    0x0000000000002dee     0x1480 ./Board/Peripheral/src/CH58x_clk.o
+ .debug_info    0x000000000000426e      0x305 ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_info    0x0000000000004573      0x3b7 ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_info    0x000000000000492a     0x1085 ./Board/Peripheral/src/CH58x_sys.o
+
+.debug_abbrev   0x0000000000000000     0x1360
+ .debug_abbrev  0x0000000000000000       0xcb ./User/main.o
+ .debug_abbrev  0x00000000000000cb       0x2d ./Rlcd/board_touch_reserved.o
+ .debug_abbrev  0x00000000000000f8      0x339 ./Rlcd/rlcd_demo.o
+ .debug_abbrev  0x0000000000000431       0xa9 ./Rlcd/rlcd_font.o
+ .debug_abbrev  0x00000000000004da      0x352 ./Rlcd/st7305.o
+ .debug_abbrev  0x000000000000082c       0x12 ./Board/Startup/startup_CH585.o
+ .debug_abbrev  0x000000000000083e      0x310 ./Board/Peripheral/src/CH58x_clk.o
+ .debug_abbrev  0x0000000000000b4e      0x13a ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_abbrev  0x0000000000000c88      0x19e ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_abbrev  0x0000000000000e26      0x53a ./Board/Peripheral/src/CH58x_sys.o
+
+.debug_aranges  0x0000000000000000      0x430
+ .debug_aranges
+                0x0000000000000000       0x20 ./User/main.o
+ .debug_aranges
+                0x0000000000000020       0x20 ./Rlcd/board_touch_reserved.o
+ .debug_aranges
+                0x0000000000000040       0xb8 ./Rlcd/rlcd_demo.o
+ .debug_aranges
+                0x00000000000000f8       0x18 ./Rlcd/rlcd_font.o
+ .debug_aranges
+                0x0000000000000110       0x70 ./Rlcd/st7305.o
+ .debug_aranges
+                0x0000000000000180       0x38 ./Board/Startup/startup_CH585.o
+ .debug_aranges
+                0x00000000000001b8       0xa0 ./Board/Peripheral/src/CH58x_clk.o
+ .debug_aranges
+                0x0000000000000258       0x58 ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_aranges
+                0x00000000000002b0       0x98 ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_aranges
+                0x0000000000000348       0xe8 ./Board/Peripheral/src/CH58x_sys.o
+
+.debug_rnglists
+                0x0000000000000000      0x7a4
+ .debug_rnglists
+                0x0000000000000000       0x16 ./User/main.o
+ .debug_rnglists
+                0x0000000000000016       0x16 ./Rlcd/board_touch_reserved.o
+ .debug_rnglists
+                0x000000000000002c      0x209 ./Rlcd/rlcd_demo.o
+ .debug_rnglists
+                0x0000000000000235      0x151 ./Rlcd/st7305.o
+ .debug_rnglists
+                0x0000000000000386       0x26 ./Board/Startup/startup_CH585.o
+ .debug_rnglists
+                0x00000000000003ac      0x18a ./Board/Peripheral/src/CH58x_clk.o
+ .debug_rnglists
+                0x0000000000000536       0x55 ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_rnglists
+                0x000000000000058b       0x9d ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_rnglists
+                0x0000000000000628      0x17c ./Board/Peripheral/src/CH58x_sys.o
+
+.debug_line     0x0000000000000000     0x75c5
+ .debug_line    0x0000000000000000       0xeb ./User/main.o
+ .debug_line    0x00000000000000eb       0x50 ./Rlcd/board_touch_reserved.o
+ .debug_line    0x000000000000013b     0x17bd ./Rlcd/rlcd_demo.o
+ .debug_line    0x00000000000018f8       0x51 ./Rlcd/rlcd_font.o
+ .debug_line    0x0000000000001949      0xb45 ./Rlcd/st7305.o
+ .debug_line    0x000000000000248e      0x1a9 ./Board/Startup/startup_CH585.o
+ .debug_line    0x0000000000002637     0x2a8c ./Board/Peripheral/src/CH58x_clk.o
+ .debug_line    0x00000000000050c3      0x5fa ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_line    0x00000000000056bd      0x972 ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_line    0x000000000000602f     0x1596 ./Board/Peripheral/src/CH58x_sys.o
+
+.debug_str      0x0000000000000000     0x16ed
+ .debug_str     0x0000000000000000      0x522 ./User/main.o
+                                        0x564 (size before relaxing)
+ .debug_str     0x0000000000000522      0x133 ./Rlcd/board_touch_reserved.o
+ .debug_str     0x0000000000000522      0x30a ./Rlcd/rlcd_demo.o
+                                        0x514 (size before relaxing)
+ .debug_str     0x000000000000082c      0x1fe ./Rlcd/rlcd_font.o
+ .debug_str     0x000000000000082c      0x29b ./Rlcd/st7305.o
+                                        0x4f9 (size before relaxing)
+ .debug_str     0x0000000000000ac7       0x83 ./Board/Startup/startup_CH585.o
+ .debug_str     0x0000000000000b4a      0x4c4 ./Board/Peripheral/src/CH58x_clk.o
+                                        0x76a (size before relaxing)
+ .debug_str     0x000000000000100e       0xe7 ./Board/Peripheral/src/CH58x_gpio.o
+                                        0x363 (size before relaxing)
+ .debug_str     0x00000000000010f5       0xe0 ./Board/Peripheral/src/CH58x_spi0.o
+                                        0x390 (size before relaxing)
+ .debug_str     0x00000000000011d5      0x518 ./Board/Peripheral/src/CH58x_sys.o
+                                        0xa7b (size before relaxing)
+
+.debug_line_str
+                0x0000000000000000      0x5a4
+ .debug_line_str
+                0x0000000000000000      0x29e ./User/main.o
+                                        0x302 (size before relaxing)
+ .debug_line_str
+                0x000000000000029e       0x27 ./Rlcd/board_touch_reserved.o
+                                        0x101 (size before relaxing)
+ .debug_line_str
+                0x00000000000002c5       0x20 ./Rlcd/rlcd_demo.o
+                                        0x230 (size before relaxing)
+ .debug_line_str
+                0x00000000000002e5       0x14 ./Rlcd/rlcd_font.o
+                                        0x21b (size before relaxing)
+ .debug_line_str
+                0x00000000000002f9      0x15e ./Rlcd/st7305.o
+                                        0x3c6 (size before relaxing)
+ .debug_line_str
+                0x0000000000000457       0x21 ./Board/Startup/startup_CH585.o
+                                         0x87 (size before relaxing)
+ .debug_line_str
+                0x0000000000000478       0xa6 ./Board/Peripheral/src/CH58x_clk.o
+                                        0x323 (size before relaxing)
+ .debug_line_str
+                0x000000000000051e       0x25 ./Board/Peripheral/src/CH58x_gpio.o
+                                        0x31b (size before relaxing)
+ .debug_line_str
+                0x0000000000000543       0x25 ./Board/Peripheral/src/CH58x_spi0.o
+                                        0x2b0 (size before relaxing)
+ .debug_line_str
+                0x0000000000000568       0x3c ./Board/Peripheral/src/CH58x_sys.o
+                                        0x3d7 (size before relaxing)
+
+.comment        0x0000000000000000       0x31
+ .comment       0x0000000000000000       0x31 ./User/main.o
+                                         0x32 (size before relaxing)
+ .comment       0x0000000000000031       0x32 ./Rlcd/board_touch_reserved.o
+ .comment       0x0000000000000031       0x32 ./Rlcd/rlcd_demo.o
+ .comment       0x0000000000000031       0x32 ./Rlcd/rlcd_font.o
+ .comment       0x0000000000000031       0x32 ./Rlcd/st7305.o
+ .comment       0x0000000000000031       0x32 ./Board/Peripheral/src/CH58x_clk.o
+ .comment       0x0000000000000031       0x32 ./Board/Peripheral/src/CH58x_gpio.o
+ .comment       0x0000000000000031       0x32 ./Board/Peripheral/src/CH58x_spi0.o
+ .comment       0x0000000000000031       0x32 ./Board/Peripheral/src/CH58x_sys.o
+
+.riscv.attributes
+                0x0000000000000000       0x51
+ .riscv.attributes
+                0x0000000000000000       0x51 ./User/main.o
+ .riscv.attributes
+                0x0000000000000051       0x51 ./Rlcd/board_touch_reserved.o
+ .riscv.attributes
+                0x00000000000000a2       0x51 ./Rlcd/rlcd_demo.o
+ .riscv.attributes
+                0x00000000000000f3       0x51 ./Rlcd/rlcd_font.o
+ .riscv.attributes
+                0x0000000000000144       0x51 ./Rlcd/st7305.o
+ .riscv.attributes
+                0x0000000000000195       0x4f ./Board/Startup/startup_CH585.o
+ .riscv.attributes
+                0x00000000000001e4       0x51 ./Board/Peripheral/src/CH58x_clk.o
+ .riscv.attributes
+                0x0000000000000235       0x51 ./Board/Peripheral/src/CH58x_gpio.o
+ .riscv.attributes
+                0x0000000000000286       0x51 ./Board/Peripheral/src/CH58x_spi0.o
+ .riscv.attributes
+                0x00000000000002d7       0x51 ./Board/Peripheral/src/CH58x_sys.o
+ .riscv.attributes
+                0x0000000000000328       0x4f d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-memset.o)
+
+.debug_frame    0x0000000000000000      0xab4
+ .debug_frame   0x0000000000000000       0x28 ./User/main.o
+ .debug_frame   0x0000000000000028       0x20 ./Rlcd/board_touch_reserved.o
+ .debug_frame   0x0000000000000048      0x354 ./Rlcd/rlcd_demo.o
+ .debug_frame   0x000000000000039c      0x164 ./Rlcd/st7305.o
+ .debug_frame   0x0000000000000500      0x200 ./Board/Peripheral/src/CH58x_clk.o
+ .debug_frame   0x0000000000000700       0x90 ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_frame   0x0000000000000790      0x110 ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_frame   0x00000000000008a0      0x214 ./Board/Peripheral/src/CH58x_sys.o
+
+.debug_loclists
+                0x0000000000000000     0x215c
+ .debug_loclists
+                0x0000000000000000      0xe03 ./Rlcd/rlcd_demo.o
+ .debug_loclists
+                0x0000000000000e03      0x36c ./Rlcd/st7305.o
+ .debug_loclists
+                0x000000000000116f      0x8ad ./Board/Peripheral/src/CH58x_clk.o
+ .debug_loclists
+                0x0000000000001a1c      0x151 ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_loclists
+                0x0000000000001b6d      0x180 ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_loclists
+                0x0000000000001ced      0x46f ./Board/Peripheral/src/CH58x_sys.o

@@ -31,5 +31,7 @@
 ../Rlcd/board_touch_reserved.c
 ../Rlcd/rlcd_demo.c
 ../Rlcd/rlcd_font.c
+../Rlcd/rlcd_font_alibaba.c
+../Rlcd/rlcd_small_font.c
 ../Rlcd/st7305.c
 ../User/main.c

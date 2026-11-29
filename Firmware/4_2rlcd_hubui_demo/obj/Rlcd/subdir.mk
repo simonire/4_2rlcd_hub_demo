@@ -8,18 +8,24 @@ C_SRCS += \
 ../Rlcd/board_touch_reserved.c \
 ../Rlcd/rlcd_demo.c \
 ../Rlcd/rlcd_font.c \
+../Rlcd/rlcd_font_alibaba.c \
+../Rlcd/rlcd_small_font.c \
 ../Rlcd/st7305.c 
 
 C_DEPS += \
 ./Rlcd/board_touch_reserved.d \
 ./Rlcd/rlcd_demo.d \
 ./Rlcd/rlcd_font.d \
+./Rlcd/rlcd_font_alibaba.d \
+./Rlcd/rlcd_small_font.d \
 ./Rlcd/st7305.d 
 
 OBJS += \
 ./Rlcd/board_touch_reserved.o \
 ./Rlcd/rlcd_demo.o \
 ./Rlcd/rlcd_font.o \
+./Rlcd/rlcd_font_alibaba.o \
+./Rlcd/rlcd_small_font.o \
 ./Rlcd/st7305.o 
 
 DIR_OBJS += \

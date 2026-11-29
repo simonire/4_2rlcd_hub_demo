@@ -8,6 +8,10 @@ d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/to
                               d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_divdi3.o) (__clz_tab)
 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-memset.o)
                               ./Rlcd/st7305.o (memset)
+d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcat.o)
+                              ./Rlcd/rlcd_demo.o (strcat)
+d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcpy.o)
+                              ./Rlcd/rlcd_demo.o (strcpy)
 
 Discarded input sections
 
@@ -29,6 +33,34 @@ Discarded input sections
  .text          0x0000000000000000        0x0 ./Rlcd/rlcd_font.o
  .data          0x0000000000000000        0x0 ./Rlcd/rlcd_font.o
  .bss           0x0000000000000000        0x0 ./Rlcd/rlcd_font.o
+ .debug_info    0x0000000000000000       0x65 ./Rlcd/rlcd_font.o
+ .debug_abbrev  0x0000000000000000       0x26 ./Rlcd/rlcd_font.o
+ .debug_aranges
+                0x0000000000000000       0x18 ./Rlcd/rlcd_font.o
+ .debug_line    0x0000000000000000       0x35 ./Rlcd/rlcd_font.o
+ .debug_str     0x0000000000000000      0x19f ./Rlcd/rlcd_font.o
+ .debug_line_str
+                0x0000000000000000       0xd4 ./Rlcd/rlcd_font.o
+ .comment       0x0000000000000000       0x32 ./Rlcd/rlcd_font.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Rlcd/rlcd_font.o
+ .text          0x0000000000000000        0x0 ./Rlcd/rlcd_font_alibaba.o
+ .data          0x0000000000000000        0x0 ./Rlcd/rlcd_font_alibaba.o
+ .bss           0x0000000000000000        0x0 ./Rlcd/rlcd_font_alibaba.o
+ .text          0x0000000000000000        0x0 ./Rlcd/rlcd_small_font.o
+ .data          0x0000000000000000        0x0 ./Rlcd/rlcd_small_font.o
+ .bss           0x0000000000000000        0x0 ./Rlcd/rlcd_small_font.o
+ .debug_info    0x0000000000000000       0x65 ./Rlcd/rlcd_small_font.o
+ .debug_abbrev  0x0000000000000000       0x26 ./Rlcd/rlcd_small_font.o
+ .debug_aranges
+                0x0000000000000000       0x18 ./Rlcd/rlcd_small_font.o
+ .debug_line    0x0000000000000000       0x35 ./Rlcd/rlcd_small_font.o
+ .debug_str     0x0000000000000000      0x19f ./Rlcd/rlcd_small_font.o
+ .debug_line_str
+                0x0000000000000000       0xe0 ./Rlcd/rlcd_small_font.o
+ .comment       0x0000000000000000       0x32 ./Rlcd/rlcd_small_font.o
+ .riscv.attributes
+                0x0000000000000000       0x51 ./Rlcd/rlcd_small_font.o
  .text          0x0000000000000000        0x0 ./Rlcd/st7305.o
  .data          0x0000000000000000        0x0 ./Rlcd/st7305.o
  .bss           0x0000000000000000        0x0 ./Rlcd/st7305.o
@@ -922,6 +954,12 @@ Discarded input sections
                 0x0000000000000000       0x51 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libgcc.a(_clz.o)
  .data          0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-memset.o)
  .bss           0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-memset.o)
+ .text          0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcat.o)
+ .data          0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcat.o)
+ .bss           0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcat.o)
+ .text          0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcpy.o)
+ .data          0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcpy.o)
+ .bss           0x0000000000000000        0x0 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcpy.o)
 
 Memory Configuration
 
@@ -936,6 +974,8 @@ LOAD ./User/main.o
 LOAD ./Rlcd/board_touch_reserved.o
 LOAD ./Rlcd/rlcd_demo.o
 LOAD ./Rlcd/rlcd_font.o
+LOAD ./Rlcd/rlcd_font_alibaba.o
+LOAD ./Rlcd/rlcd_small_font.o
 LOAD ./Rlcd/st7305.o
 LOAD ./Board/Startup/startup_CH585.o
 LOAD ./Board/Peripheral/src/CH58x_adc.o
@@ -1066,7 +1106,7 @@ END GROUP
  *fill*         0x00000000200003dc        0x0 
                 0x00000000200003dc                PROVIDE (_highcode_vma_end = .)
 
-.text           0x00000000000003e0     0x4170
+.text           0x00000000000003e0     0x4b4c
                 0x00000000000003e0                . = ALIGN (0x4)
  *(SORT_NONE(.handle_reset))
  .handle_reset  0x00000000000003e0       0x42 ./Board/Startup/startup_CH585.o
@@ -1084,138 +1124,150 @@ END GROUP
  .text.connected
                 0x0000000000000466       0x20 ./Rlcd/rlcd_demo.o
  .text.update_data
-                0x0000000000000486       0xb0 ./Rlcd/rlcd_demo.o
+                0x0000000000000486       0xac ./Rlcd/rlcd_demo.o
  .text.codepoint
-                0x0000000000000536       0x56 ./Rlcd/rlcd_demo.o
+                0x0000000000000532       0x56 ./Rlcd/rlcd_demo.o
  .text.text_width
-                0x000000000000058c       0x64 ./Rlcd/rlcd_demo.o
- .text.inside   0x00000000000005f0       0xa8 ./Rlcd/rlcd_demo.o
- .text.card     0x0000000000000698       0xae ./Rlcd/rlcd_demo.o
- .text.text     0x0000000000000746       0xce ./Rlcd/rlcd_demo.o
- .text.right    0x0000000000000814       0x24 ./Rlcd/rlcd_demo.o
- .text.rate     0x0000000000000838      0x10c ./Rlcd/rlcd_demo.o
- .text.field    0x0000000000000944       0x2c ./Rlcd/rlcd_demo.o
- .text.port_heading
-                0x0000000000000970      0x2c6 ./Rlcd/rlcd_demo.o
+                0x0000000000000588       0x60 ./Rlcd/rlcd_demo.o
+ .text.inside   0x00000000000005e8       0xa8 ./Rlcd/rlcd_demo.o
+ .text.number   0x0000000000000690       0x70 ./Rlcd/rlcd_demo.o
+ .text.card     0x0000000000000700       0xae ./Rlcd/rlcd_demo.o
+ .text.line     0x00000000000007ae       0x8a ./Rlcd/rlcd_demo.o
+ .text.small_text
+                0x0000000000000838       0xbc ./Rlcd/rlcd_demo.o
+ .text.compact_rate
+                0x00000000000008f4       0xc8 ./Rlcd/rlcd_demo.o
+ .text.text     0x00000000000009bc       0xca ./Rlcd/rlcd_demo.o
+ .text.right    0x0000000000000a86       0x24 ./Rlcd/rlcd_demo.o
+ .text.field    0x0000000000000aaa       0x2c ./Rlcd/rlcd_demo.o
  .text.center.constprop.0
-                0x0000000000000c36       0x32 ./Rlcd/rlcd_demo.o
+                0x0000000000000ad6       0x32 ./Rlcd/rlcd_demo.o
  .text.RlcdDemo_Render
-                0x0000000000000c68      0x46a ./Rlcd/rlcd_demo.o
-                0x0000000000000c68                RlcdDemo_Render
+                0x0000000000000b08      0x8de ./Rlcd/rlcd_demo.o
+                0x0000000000000b08                RlcdDemo_Render
  .text.RlcdDemo_Init
-                0x00000000000010d2       0x28 ./Rlcd/rlcd_demo.o
-                0x00000000000010d2                RlcdDemo_Init
+                0x00000000000013e6       0x2a ./Rlcd/rlcd_demo.o
+                0x00000000000013e6                RlcdDemo_Init
  .text.RlcdDemo_SetPage
-                0x00000000000010fa       0x12 ./Rlcd/rlcd_demo.o
-                0x00000000000010fa                RlcdDemo_SetPage
+                0x0000000000001410       0x14 ./Rlcd/rlcd_demo.o
+                0x0000000000001410                RlcdDemo_SetPage
  .text.RlcdDemo_NextPage
-                0x000000000000110c        0xe ./Rlcd/rlcd_demo.o
-                0x000000000000110c                RlcdDemo_NextPage
+                0x0000000000001424        0xa ./Rlcd/rlcd_demo.o
+                0x0000000000001424                RlcdDemo_NextPage
  .text.RlcdDemo_Tick1s
-                0x000000000000111a       0x70 ./Rlcd/rlcd_demo.o
-                0x000000000000111a                RlcdDemo_Tick1s
+                0x000000000000142e       0x6a ./Rlcd/rlcd_demo.o
+                0x000000000000142e                RlcdDemo_Tick1s
  .text.lcd_write_data
-                0x000000000000118a       0x3a ./Rlcd/st7305.o
+                0x0000000000001498       0x3a ./Rlcd/st7305.o
  .text.lcd_write_parameter
-                0x00000000000011c4       0x2e ./Rlcd/st7305.o
+                0x00000000000014d2       0x2e ./Rlcd/st7305.o
  .text.lcd_write_command
-                0x00000000000011f2       0x2e ./Rlcd/st7305.o
+                0x0000000000001500       0x2e ./Rlcd/st7305.o
  .text.ST7305_Fill
-                0x0000000000001220       0x14 ./Rlcd/st7305.o
-                0x0000000000001220                ST7305_Fill
+                0x000000000000152e       0x14 ./Rlcd/st7305.o
+                0x000000000000152e                ST7305_Fill
  .text.ST7305_Clear
-                0x0000000000001234        0x4 ./Rlcd/st7305.o
-                0x0000000000001234                ST7305_Clear
+                0x0000000000001542        0x4 ./Rlcd/st7305.o
+                0x0000000000001542                ST7305_Clear
  .text.ST7305_DrawPixel
-                0x0000000000001238       0x5a ./Rlcd/st7305.o
-                0x0000000000001238                ST7305_DrawPixel
+                0x0000000000001546       0x5a ./Rlcd/st7305.o
+                0x0000000000001546                ST7305_DrawPixel
  .text.ST7305_FillRect
-                0x0000000000001292       0x92 ./Rlcd/st7305.o
-                0x0000000000001292                ST7305_FillRect
+                0x00000000000015a0       0x92 ./Rlcd/st7305.o
+                0x00000000000015a0                ST7305_FillRect
  .text.ST7305_Flush
-                0x0000000000001324       0xa6 ./Rlcd/st7305.o
-                0x0000000000001324                ST7305_Flush
+                0x0000000000001632       0xa6 ./Rlcd/st7305.o
+                0x0000000000001632                ST7305_Flush
  .text.ST7305_Init
-                0x00000000000013ca      0x2ba ./Rlcd/st7305.o
-                0x00000000000013ca                ST7305_Init
+                0x00000000000016d8      0x2b2 ./Rlcd/st7305.o
+                0x00000000000016d8                ST7305_Init
  .text.HSECFG_Capacitance
-                0x0000000000001684       0x50 ./Board/Peripheral/src/CH58x_clk.o
-                0x0000000000001684                HSECFG_Capacitance
+                0x000000000000198a       0x50 ./Board/Peripheral/src/CH58x_clk.o
+                0x000000000000198a                HSECFG_Capacitance
  .text.GPIOA_ModeCfg
-                0x00000000000016d4       0x82 ./Board/Peripheral/src/CH58x_gpio.o
-                0x00000000000016d4                GPIOA_ModeCfg
+                0x00000000000019da       0x82 ./Board/Peripheral/src/CH58x_gpio.o
+                0x00000000000019da                GPIOA_ModeCfg
  .text.SPI0_MasterDefInit
-                0x0000000000001756       0x24 ./Board/Peripheral/src/CH58x_spi0.o
-                0x0000000000001756                SPI0_MasterDefInit
+                0x0000000000001a5c       0x24 ./Board/Peripheral/src/CH58x_spi0.o
+                0x0000000000001a5c                SPI0_MasterDefInit
  .text.SPI0_CLKCfg
-                0x000000000000177a       0x22 ./Board/Peripheral/src/CH58x_spi0.o
-                0x000000000000177a                SPI0_CLKCfg
+                0x0000000000001a80       0x22 ./Board/Peripheral/src/CH58x_spi0.o
+                0x0000000000001a80                SPI0_CLKCfg
  .text.SPI0_DataMode
-                0x000000000000179c       0x56 ./Board/Peripheral/src/CH58x_spi0.o
-                0x000000000000179c                SPI0_DataMode
+                0x0000000000001aa2       0x56 ./Board/Peripheral/src/CH58x_spi0.o
+                0x0000000000001aa2                SPI0_DataMode
  .text.SPI0_MasterSendByte
-                0x00000000000017f2       0x20 ./Board/Peripheral/src/CH58x_spi0.o
-                0x00000000000017f2                SPI0_MasterSendByte
+                0x0000000000001af8       0x20 ./Board/Peripheral/src/CH58x_spi0.o
+                0x0000000000001af8                SPI0_MasterSendByte
  .text.SPI0_MasterTrans
-                0x0000000000001812       0x36 ./Board/Peripheral/src/CH58x_spi0.o
-                0x0000000000001812                SPI0_MasterTrans
+                0x0000000000001b18       0x36 ./Board/Peripheral/src/CH58x_spi0.o
+                0x0000000000001b18                SPI0_MasterTrans
+ .text.strcat   0x0000000000001b4e       0x18 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcat.o)
+                0x0000000000001b4e                strcat
+ .text.strcpy   0x0000000000001b66       0x10 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcpy.o)
+                0x0000000000001b66                strcpy
  *(.rodata)
  *(.rodata*)
- *fill*         0x0000000000001848        0x0 
- .rodata.rate.str1.4
-                0x0000000000001848        0x8 ./Rlcd/rlcd_demo.o
- .rodata.port_heading.str1.4
-                0x0000000000001850        0x4 ./Rlcd/rlcd_demo.o
+ *fill*         0x0000000000001b76        0x2 
+ .rodata.compact_rate.str1.4
+                0x0000000000001b78        0x6 ./Rlcd/rlcd_demo.o
+ *fill*         0x0000000000001b7e        0x2 
  .rodata.RlcdDemo_Render.str1.4
-                0x0000000000001854      0x11b ./Rlcd/rlcd_demo.o
- *fill*         0x000000000000196f        0x1 
+                0x0000000000001b80       0xdb ./Rlcd/rlcd_demo.o
+ *fill*         0x0000000000001c5b        0x1 
+ .rodata.ys.1   0x0000000000001c5c        0xc ./Rlcd/rlcd_demo.o
+ .rodata.xs.2   0x0000000000001c68        0xc ./Rlcd/rlcd_demo.o
  .rodata.str1.4
-                0x0000000000001970       0x73 ./Rlcd/rlcd_demo.o
- *fill*         0x00000000000019e3        0x1 
- .rodata.titles.0
-                0x00000000000019e4        0xc ./Rlcd/rlcd_demo.o
- .rodata.wave   0x00000000000019f0       0x10 ./Rlcd/rlcd_demo.o
- .rodata.ports  0x0000000000001a00       0x54 ./Rlcd/rlcd_demo.o
+                0x0000000000001c74       0x77 ./Rlcd/rlcd_demo.o
+ *fill*         0x0000000000001ceb        0x1 
+ .rodata.wave   0x0000000000001cec       0x10 ./Rlcd/rlcd_demo.o
+ .rodata.ports  0x0000000000001cfc       0x54 ./Rlcd/rlcd_demo.o
  .rodata.protocol
-                0x0000000000001a54       0x1c ./Rlcd/rlcd_demo.o
+                0x0000000000001d50       0x1c ./Rlcd/rlcd_demo.o
  .rodata.base_up
-                0x0000000000001a70        0xe ./Rlcd/rlcd_demo.o
- *fill*         0x0000000000001a7e        0x2 
+                0x0000000000001d6c        0xe ./Rlcd/rlcd_demo.o
+ *fill*         0x0000000000001d7a        0x2 
  .rodata.base_down
-                0x0000000000001a80        0xe ./Rlcd/rlcd_demo.o
- *fill*         0x0000000000001a8e        0x2 
+                0x0000000000001d7c        0xe ./Rlcd/rlcd_demo.o
+ *fill*         0x0000000000001d8a        0x2 
+ .rodata.rlcd_unit_glyphs
+                0x0000000000001d8c      0x1b8 ./Rlcd/rlcd_font_alibaba.o
+                0x0000000000001d8c                rlcd_unit_glyphs
+ .rodata.rlcd_rate_glyphs
+                0x0000000000001f44      0x420 ./Rlcd/rlcd_font_alibaba.o
+                0x0000000000001f44                rlcd_rate_glyphs
  .rodata.rlcd_glyphs
-                0x0000000000001a90     0x2aa0 ./Rlcd/rlcd_font.o
-                0x0000000000001a90                rlcd_glyphs
+                0x0000000000002364     0x2ba8 ./Rlcd/rlcd_font_alibaba.o
+                0x0000000000002364                rlcd_glyphs
  .rodata.b3_data.2
-                0x0000000000004530        0xa ./Rlcd/st7305.o
- *fill*         0x000000000000453a        0x2 
+                0x0000000000004f0c        0xa ./Rlcd/st7305.o
+ *fill*         0x0000000000004f16        0x2 
  .rodata.GPIOA_ModeCfg
-                0x000000000000453c       0x14 ./Board/Peripheral/src/CH58x_gpio.o
+                0x0000000000004f18       0x14 ./Board/Peripheral/src/CH58x_gpio.o
  *(.sdata2.*)
  *(.glue_7)
  *(.glue_7t)
  *(.gnu.linkonce.t.*)
-                0x0000000000004550                . = ALIGN (0x4)
+                0x0000000000004f2c                . = ALIGN (0x4)
 
-.fini           0x0000000000004550        0x0
+.fini           0x0000000000004f2c        0x0
  *(SORT_NONE(.fini))
-                0x0000000000004550                . = ALIGN (0x4)
+                0x0000000000004f2c                . = ALIGN (0x4)
                 [!provide]                        PROVIDE (_etext = .)
                 [!provide]                        PROVIDE (_eitcm = .)
 
-.preinit_array  0x0000000000004550        0x0
+.preinit_array  0x0000000000004f2c        0x0
                 [!provide]                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array)
                 [!provide]                        PROVIDE (__preinit_array_end = .)
 
-.init_array     0x0000000000004550        0x0
+.init_array     0x0000000000004f2c        0x0
                 [!provide]                        PROVIDE (__init_array_start = .)
  *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
  *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
                 [!provide]                        PROVIDE (__init_array_end = .)
 
-.fini_array     0x0000000000004550        0x0
+.fini_array     0x0000000000004f2c        0x0
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
  *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
@@ -1235,11 +1287,11 @@ END GROUP
  *(SORT_BY_NAME(.dtors.*))
  *(.dtors)
 
-.dlalign        0x0000000000004550        0x0
-                0x0000000000004550                . = ALIGN (0x4)
-                0x0000000000004550                PROVIDE (_data_lma = .)
+.dlalign        0x0000000000004f2c        0x0
+                0x0000000000004f2c                . = ALIGN (0x4)
+                0x0000000000004f2c                PROVIDE (_data_lma = .)
 
-.data           0x00000000200003dc       0x14 load address 0x0000000000004550
+.data           0x00000000200003dc       0x2c load address 0x0000000000004f2c
                 0x00000000200003dc                . = ALIGN (0x4)
                 0x00000000200003dc                PROVIDE (_data_vma = .)
  *(.gnu.linkonce.r.*)
@@ -1256,51 +1308,62 @@ END GROUP
  *(.srodata.cst4)
  *(.srodata.cst2)
  *(.srodata .srodata.*)
+ .srodata.order.0
+                0x00000000200003e0        0x6 ./Rlcd/rlcd_demo.o
+ *fill*         0x00000000200003e6        0x2 
+ .srodata.titles.3
+                0x00000000200003e8        0x8 ./Rlcd/rlcd_demo.o
+ .srodata.rlcd_unit_glyph_count
+                0x00000000200003f0        0x4 ./Rlcd/rlcd_font_alibaba.o
+                0x00000000200003f0                rlcd_unit_glyph_count
+ .srodata.rlcd_rate_glyph_count
+                0x00000000200003f4        0x4 ./Rlcd/rlcd_font_alibaba.o
+                0x00000000200003f4                rlcd_rate_glyph_count
  .srodata.rlcd_glyph_count
-                0x00000000200003e0        0x4 ./Rlcd/rlcd_font.o
-                0x00000000200003e0                rlcd_glyph_count
+                0x00000000200003f8        0x4 ./Rlcd/rlcd_font_alibaba.o
+                0x00000000200003f8                rlcd_glyph_count
  .srodata.gate_data.0
-                0x00000000200003e4        0x3 ./Rlcd/st7305.o
- *fill*         0x00000000200003e7        0x1 
+                0x00000000200003fc        0x3 ./Rlcd/st7305.o
+ *fill*         0x00000000200003ff        0x1 
  .srodata.b4_data.1
-                0x00000000200003e8        0x8 ./Rlcd/st7305.o
-                0x00000000200003f0                . = ALIGN (0x4)
-                0x00000000200003f0                PROVIDE (_edata = .)
+                0x0000000020000400        0x8 ./Rlcd/st7305.o
+                0x0000000020000408                . = ALIGN (0x4)
+                0x0000000020000408                PROVIDE (_edata = .)
 
-.rela.dyn       0x00000000200003f0        0x0 load address 0x0000000000004564
- .rela.init     0x00000000200003f0        0x0 ./User/main.o
- .rela.vector   0x00000000200003f0        0x0 ./User/main.o
+.rela.dyn       0x0000000020000408        0x0 load address 0x0000000000004f58
+ .rela.init     0x0000000020000408        0x0 ./User/main.o
+ .rela.vector   0x0000000020000408        0x0 ./User/main.o
  .rela.handle_reset
-                0x00000000200003f0        0x0 ./User/main.o
+                0x0000000020000408        0x0 ./User/main.o
  .rela.highcode_init
-                0x00000000200003f0        0x0 ./User/main.o
+                0x0000000020000408        0x0 ./User/main.o
 
-.bss            0x00000000200003f0     0x3ae0 load address 0x0000000000004564
-                0x00000000200003f0                . = ALIGN (0x4)
-                0x00000000200003f0                PROVIDE (_sbss = .)
+.bss            0x0000000020000408     0x3ae0 load address 0x0000000000004f58
+                0x0000000020000408                . = ALIGN (0x4)
+                0x0000000020000408                PROVIDE (_sbss = .)
  *(.sbss*)
  .sbss.animation
-                0x00000000200003f0        0x1 ./Rlcd/rlcd_demo.o
+                0x0000000020000408        0x1 ./Rlcd/rlcd_demo.o
  .sbss.auto_cycle
-                0x00000000200003f1        0x1 ./Rlcd/rlcd_demo.o
- .sbss.phase    0x00000000200003f2        0x1 ./Rlcd/rlcd_demo.o
- .sbss.seconds  0x00000000200003f3        0x1 ./Rlcd/rlcd_demo.o
- .sbss.scene    0x00000000200003f4        0x4 ./Rlcd/rlcd_demo.o
- .sbss.page     0x00000000200003f8        0x4 ./Rlcd/rlcd_demo.o
+                0x0000000020000409        0x1 ./Rlcd/rlcd_demo.o
+ .sbss.phase    0x000000002000040a        0x1 ./Rlcd/rlcd_demo.o
+ .sbss.seconds  0x000000002000040b        0x1 ./Rlcd/rlcd_demo.o
+ .sbss.scene    0x000000002000040c        0x4 ./Rlcd/rlcd_demo.o
+ .sbss.page     0x0000000020000410        0x4 ./Rlcd/rlcd_demo.o
  .sbss.chip_info
-                0x00000000200003fc        0x4 ./Board/Peripheral/src/CH58x_sys.o
-                0x00000000200003fc                chip_info
+                0x0000000020000414        0x4 ./Board/Peripheral/src/CH58x_sys.o
+                0x0000000020000414                chip_info
  *(.gnu.linkonce.sb.*)
  *(.bss*)
- .bss.up        0x0000000020000400       0x1c ./Rlcd/rlcd_demo.o
- .bss.down      0x000000002000041c       0x1c ./Rlcd/rlcd_demo.o
+ .bss.up        0x0000000020000418       0x1c ./Rlcd/rlcd_demo.o
+ .bss.down      0x0000000020000434       0x1c ./Rlcd/rlcd_demo.o
  .bss.g_framebuffer
-                0x0000000020000438     0x3a98 ./Rlcd/st7305.o
+                0x0000000020000450     0x3a98 ./Rlcd/st7305.o
  *(.gnu.linkonce.b.*)
  *(COMMON*)
-                0x0000000020003ed0                . = ALIGN (0x4)
-                0x0000000020003ed0                PROVIDE (_ebss = .)
-                0x0000000020003ed0                PROVIDE (_end = _ebss)
+                0x0000000020003ee8                . = ALIGN (0x4)
+                0x0000000020003ee8                PROVIDE (_ebss = .)
+                0x0000000020003ee8                PROVIDE (_end = _ebss)
                 [!provide]                        PROVIDE (end = .)
 
 .stack          0x0000000020020000        0x0
@@ -1308,106 +1371,106 @@ END GROUP
                 0x0000000020020000                PROVIDE (_eusrstack = .)
 OUTPUT(4_2rlcd_hubui_demo.elf elf32-littleriscv)
 
-.debug_info     0x0000000000000000     0x59af
+.debug_info     0x0000000000000000     0x6132
  .debug_info    0x0000000000000000      0x28e ./User/main.o
  .debug_info    0x000000000000028e       0x39 ./Rlcd/board_touch_reserved.o
- .debug_info    0x00000000000002c7     0x1928 ./Rlcd/rlcd_demo.o
- .debug_info    0x0000000000001bef      0x141 ./Rlcd/rlcd_font.o
- .debug_info    0x0000000000001d30     0x109b ./Rlcd/st7305.o
- .debug_info    0x0000000000002dcb       0x23 ./Board/Startup/startup_CH585.o
- .debug_info    0x0000000000002dee     0x1480 ./Board/Peripheral/src/CH58x_clk.o
- .debug_info    0x000000000000426e      0x305 ./Board/Peripheral/src/CH58x_gpio.o
- .debug_info    0x0000000000004573      0x3b7 ./Board/Peripheral/src/CH58x_spi0.o
- .debug_info    0x000000000000492a     0x1085 ./Board/Peripheral/src/CH58x_sys.o
+ .debug_info    0x00000000000002c7     0x2021 ./Rlcd/rlcd_demo.o
+ .debug_info    0x00000000000022e8      0x1cb ./Rlcd/rlcd_font_alibaba.o
+ .debug_info    0x00000000000024b3     0x109b ./Rlcd/st7305.o
+ .debug_info    0x000000000000354e       0x23 ./Board/Startup/startup_CH585.o
+ .debug_info    0x0000000000003571     0x1480 ./Board/Peripheral/src/CH58x_clk.o
+ .debug_info    0x00000000000049f1      0x305 ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_info    0x0000000000004cf6      0x3b7 ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_info    0x00000000000050ad     0x1085 ./Board/Peripheral/src/CH58x_sys.o
 
-.debug_abbrev   0x0000000000000000     0x1360
+.debug_abbrev   0x0000000000000000     0x13ed
  .debug_abbrev  0x0000000000000000       0xcb ./User/main.o
  .debug_abbrev  0x00000000000000cb       0x2d ./Rlcd/board_touch_reserved.o
- .debug_abbrev  0x00000000000000f8      0x339 ./Rlcd/rlcd_demo.o
- .debug_abbrev  0x0000000000000431       0xa9 ./Rlcd/rlcd_font.o
- .debug_abbrev  0x00000000000004da      0x352 ./Rlcd/st7305.o
- .debug_abbrev  0x000000000000082c       0x12 ./Board/Startup/startup_CH585.o
- .debug_abbrev  0x000000000000083e      0x310 ./Board/Peripheral/src/CH58x_clk.o
- .debug_abbrev  0x0000000000000b4e      0x13a ./Board/Peripheral/src/CH58x_gpio.o
- .debug_abbrev  0x0000000000000c88      0x19e ./Board/Peripheral/src/CH58x_spi0.o
- .debug_abbrev  0x0000000000000e26      0x53a ./Board/Peripheral/src/CH58x_sys.o
+ .debug_abbrev  0x00000000000000f8      0x3c2 ./Rlcd/rlcd_demo.o
+ .debug_abbrev  0x00000000000004ba       0xad ./Rlcd/rlcd_font_alibaba.o
+ .debug_abbrev  0x0000000000000567      0x352 ./Rlcd/st7305.o
+ .debug_abbrev  0x00000000000008b9       0x12 ./Board/Startup/startup_CH585.o
+ .debug_abbrev  0x00000000000008cb      0x310 ./Board/Peripheral/src/CH58x_clk.o
+ .debug_abbrev  0x0000000000000bdb      0x13a ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_abbrev  0x0000000000000d15      0x19e ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_abbrev  0x0000000000000eb3      0x53a ./Board/Peripheral/src/CH58x_sys.o
 
-.debug_aranges  0x0000000000000000      0x430
+.debug_aranges  0x0000000000000000      0x440
  .debug_aranges
                 0x0000000000000000       0x20 ./User/main.o
  .debug_aranges
                 0x0000000000000020       0x20 ./Rlcd/board_touch_reserved.o
  .debug_aranges
-                0x0000000000000040       0xb8 ./Rlcd/rlcd_demo.o
+                0x0000000000000040       0xc8 ./Rlcd/rlcd_demo.o
  .debug_aranges
-                0x00000000000000f8       0x18 ./Rlcd/rlcd_font.o
+                0x0000000000000108       0x18 ./Rlcd/rlcd_font_alibaba.o
  .debug_aranges
-                0x0000000000000110       0x70 ./Rlcd/st7305.o
+                0x0000000000000120       0x70 ./Rlcd/st7305.o
  .debug_aranges
-                0x0000000000000180       0x38 ./Board/Startup/startup_CH585.o
+                0x0000000000000190       0x38 ./Board/Startup/startup_CH585.o
  .debug_aranges
-                0x00000000000001b8       0xa0 ./Board/Peripheral/src/CH58x_clk.o
+                0x00000000000001c8       0xa0 ./Board/Peripheral/src/CH58x_clk.o
  .debug_aranges
-                0x0000000000000258       0x58 ./Board/Peripheral/src/CH58x_gpio.o
+                0x0000000000000268       0x58 ./Board/Peripheral/src/CH58x_gpio.o
  .debug_aranges
-                0x00000000000002b0       0x98 ./Board/Peripheral/src/CH58x_spi0.o
+                0x00000000000002c0       0x98 ./Board/Peripheral/src/CH58x_spi0.o
  .debug_aranges
-                0x0000000000000348       0xe8 ./Board/Peripheral/src/CH58x_sys.o
+                0x0000000000000358       0xe8 ./Board/Peripheral/src/CH58x_sys.o
 
 .debug_rnglists
-                0x0000000000000000      0x7a4
+                0x0000000000000000      0x79b
  .debug_rnglists
                 0x0000000000000000       0x16 ./User/main.o
  .debug_rnglists
                 0x0000000000000016       0x16 ./Rlcd/board_touch_reserved.o
  .debug_rnglists
-                0x000000000000002c      0x209 ./Rlcd/rlcd_demo.o
+                0x000000000000002c      0x200 ./Rlcd/rlcd_demo.o
  .debug_rnglists
-                0x0000000000000235      0x151 ./Rlcd/st7305.o
+                0x000000000000022c      0x151 ./Rlcd/st7305.o
  .debug_rnglists
-                0x0000000000000386       0x26 ./Board/Startup/startup_CH585.o
+                0x000000000000037d       0x26 ./Board/Startup/startup_CH585.o
  .debug_rnglists
-                0x00000000000003ac      0x18a ./Board/Peripheral/src/CH58x_clk.o
+                0x00000000000003a3      0x18a ./Board/Peripheral/src/CH58x_clk.o
  .debug_rnglists
-                0x0000000000000536       0x55 ./Board/Peripheral/src/CH58x_gpio.o
+                0x000000000000052d       0x55 ./Board/Peripheral/src/CH58x_gpio.o
  .debug_rnglists
-                0x000000000000058b       0x9d ./Board/Peripheral/src/CH58x_spi0.o
+                0x0000000000000582       0x9d ./Board/Peripheral/src/CH58x_spi0.o
  .debug_rnglists
-                0x0000000000000628      0x17c ./Board/Peripheral/src/CH58x_sys.o
+                0x000000000000061f      0x17c ./Board/Peripheral/src/CH58x_sys.o
 
-.debug_line     0x0000000000000000     0x75c5
+.debug_line     0x0000000000000000     0x78e4
  .debug_line    0x0000000000000000       0xeb ./User/main.o
  .debug_line    0x00000000000000eb       0x50 ./Rlcd/board_touch_reserved.o
- .debug_line    0x000000000000013b     0x17bd ./Rlcd/rlcd_demo.o
- .debug_line    0x00000000000018f8       0x51 ./Rlcd/rlcd_font.o
- .debug_line    0x0000000000001949      0xb45 ./Rlcd/st7305.o
- .debug_line    0x000000000000248e      0x1a9 ./Board/Startup/startup_CH585.o
- .debug_line    0x0000000000002637     0x2a8c ./Board/Peripheral/src/CH58x_clk.o
- .debug_line    0x00000000000050c3      0x5fa ./Board/Peripheral/src/CH58x_gpio.o
- .debug_line    0x00000000000056bd      0x972 ./Board/Peripheral/src/CH58x_spi0.o
- .debug_line    0x000000000000602f     0x1596 ./Board/Peripheral/src/CH58x_sys.o
+ .debug_line    0x000000000000013b     0x1adc ./Rlcd/rlcd_demo.o
+ .debug_line    0x0000000000001c17       0x51 ./Rlcd/rlcd_font_alibaba.o
+ .debug_line    0x0000000000001c68      0xb45 ./Rlcd/st7305.o
+ .debug_line    0x00000000000027ad      0x1a9 ./Board/Startup/startup_CH585.o
+ .debug_line    0x0000000000002956     0x2a8c ./Board/Peripheral/src/CH58x_clk.o
+ .debug_line    0x00000000000053e2      0x5fa ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_line    0x00000000000059dc      0x972 ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_line    0x000000000000634e     0x1596 ./Board/Peripheral/src/CH58x_sys.o
 
-.debug_str      0x0000000000000000     0x16ed
+.debug_str      0x0000000000000000     0x1771
  .debug_str     0x0000000000000000      0x522 ./User/main.o
                                         0x564 (size before relaxing)
  .debug_str     0x0000000000000522      0x133 ./Rlcd/board_touch_reserved.o
- .debug_str     0x0000000000000522      0x30a ./Rlcd/rlcd_demo.o
-                                        0x514 (size before relaxing)
- .debug_str     0x000000000000082c      0x1fe ./Rlcd/rlcd_font.o
- .debug_str     0x000000000000082c      0x29b ./Rlcd/st7305.o
+ .debug_str     0x0000000000000522      0x394 ./Rlcd/rlcd_demo.o
+                                        0x5a3 (size before relaxing)
+ .debug_str     0x00000000000008b6      0x24c ./Rlcd/rlcd_font_alibaba.o
+ .debug_str     0x00000000000008b6      0x29b ./Rlcd/st7305.o
                                         0x4f9 (size before relaxing)
- .debug_str     0x0000000000000ac7       0x83 ./Board/Startup/startup_CH585.o
- .debug_str     0x0000000000000b4a      0x4c4 ./Board/Peripheral/src/CH58x_clk.o
+ .debug_str     0x0000000000000b51       0x83 ./Board/Startup/startup_CH585.o
+ .debug_str     0x0000000000000bd4      0x4c4 ./Board/Peripheral/src/CH58x_clk.o
                                         0x76a (size before relaxing)
- .debug_str     0x000000000000100e       0xe7 ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_str     0x0000000000001098       0xe7 ./Board/Peripheral/src/CH58x_gpio.o
                                         0x363 (size before relaxing)
- .debug_str     0x00000000000010f5       0xe0 ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_str     0x000000000000117f       0xe0 ./Board/Peripheral/src/CH58x_spi0.o
                                         0x390 (size before relaxing)
- .debug_str     0x00000000000011d5      0x518 ./Board/Peripheral/src/CH58x_sys.o
+ .debug_str     0x000000000000125f      0x512 ./Board/Peripheral/src/CH58x_sys.o
                                         0xa7b (size before relaxing)
 
 .debug_line_str
-                0x0000000000000000      0x5a4
+                0x0000000000000000      0x5ac
  .debug_line_str
                 0x0000000000000000      0x29e ./User/main.o
                                         0x302 (size before relaxing)
@@ -1415,28 +1478,28 @@ OUTPUT(4_2rlcd_hubui_demo.elf elf32-littleriscv)
                 0x000000000000029e       0x27 ./Rlcd/board_touch_reserved.o
                                         0x101 (size before relaxing)
  .debug_line_str
-                0x00000000000002c5       0x20 ./Rlcd/rlcd_demo.o
-                                        0x230 (size before relaxing)
+                0x00000000000002c5       0xad ./Rlcd/rlcd_demo.o
+                                        0x2bd (size before relaxing)
  .debug_line_str
-                0x00000000000002e5       0x14 ./Rlcd/rlcd_font.o
-                                        0x21b (size before relaxing)
+                0x0000000000000372       0x1c ./Rlcd/rlcd_font_alibaba.o
+                                        0x233 (size before relaxing)
  .debug_line_str
-                0x00000000000002f9      0x15e ./Rlcd/st7305.o
+                0x000000000000038e       0xd1 ./Rlcd/st7305.o
                                         0x3c6 (size before relaxing)
  .debug_line_str
-                0x0000000000000457       0x21 ./Board/Startup/startup_CH585.o
+                0x000000000000045f       0x21 ./Board/Startup/startup_CH585.o
                                          0x87 (size before relaxing)
  .debug_line_str
-                0x0000000000000478       0xa6 ./Board/Peripheral/src/CH58x_clk.o
+                0x0000000000000480       0xa6 ./Board/Peripheral/src/CH58x_clk.o
                                         0x323 (size before relaxing)
  .debug_line_str
-                0x000000000000051e       0x25 ./Board/Peripheral/src/CH58x_gpio.o
+                0x0000000000000526       0x25 ./Board/Peripheral/src/CH58x_gpio.o
                                         0x31b (size before relaxing)
  .debug_line_str
-                0x0000000000000543       0x25 ./Board/Peripheral/src/CH58x_spi0.o
+                0x000000000000054b       0x25 ./Board/Peripheral/src/CH58x_spi0.o
                                         0x2b0 (size before relaxing)
  .debug_line_str
-                0x0000000000000568       0x3c ./Board/Peripheral/src/CH58x_sys.o
+                0x0000000000000570       0x3c ./Board/Peripheral/src/CH58x_sys.o
                                         0x3d7 (size before relaxing)
 
 .comment        0x0000000000000000       0x31
@@ -1444,12 +1507,14 @@ OUTPUT(4_2rlcd_hubui_demo.elf elf32-littleriscv)
                                          0x32 (size before relaxing)
  .comment       0x0000000000000031       0x32 ./Rlcd/board_touch_reserved.o
  .comment       0x0000000000000031       0x32 ./Rlcd/rlcd_demo.o
- .comment       0x0000000000000031       0x32 ./Rlcd/rlcd_font.o
+ .comment       0x0000000000000031       0x32 ./Rlcd/rlcd_font_alibaba.o
  .comment       0x0000000000000031       0x32 ./Rlcd/st7305.o
  .comment       0x0000000000000031       0x32 ./Board/Peripheral/src/CH58x_clk.o
  .comment       0x0000000000000031       0x32 ./Board/Peripheral/src/CH58x_gpio.o
  .comment       0x0000000000000031       0x32 ./Board/Peripheral/src/CH58x_spi0.o
  .comment       0x0000000000000031       0x32 ./Board/Peripheral/src/CH58x_sys.o
+ .comment       0x0000000000000031       0x32 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcat.o)
+ .comment       0x0000000000000031       0x32 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcpy.o)
 
 .riscv.attributes
                 0x0000000000000000       0x51
@@ -1460,7 +1525,7 @@ OUTPUT(4_2rlcd_hubui_demo.elf elf32-littleriscv)
  .riscv.attributes
                 0x00000000000000a2       0x51 ./Rlcd/rlcd_demo.o
  .riscv.attributes
-                0x00000000000000f3       0x51 ./Rlcd/rlcd_font.o
+                0x00000000000000f3       0x51 ./Rlcd/rlcd_font_alibaba.o
  .riscv.attributes
                 0x0000000000000144       0x51 ./Rlcd/st7305.o
  .riscv.attributes
@@ -1475,28 +1540,32 @@ OUTPUT(4_2rlcd_hubui_demo.elf elf32-littleriscv)
                 0x00000000000002d7       0x51 ./Board/Peripheral/src/CH58x_sys.o
  .riscv.attributes
                 0x0000000000000328       0x4f d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-memset.o)
+ .riscv.attributes
+                0x0000000000000377       0x51 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcat.o)
+ .riscv.attributes
+                0x00000000000003c8       0x51 d:/application/mounriver_studio3/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc12/bin/../lib/gcc/riscv-wch-elf/12.2.0/../../../../riscv-wch-elf/lib/rv32imc_zba_zbb_zbc_zbs_xw/ilp32\libg_nano.a(lib_a-strcpy.o)
 
-.debug_frame    0x0000000000000000      0xab4
+.debug_frame    0x0000000000000000      0xb0c
  .debug_frame   0x0000000000000000       0x28 ./User/main.o
  .debug_frame   0x0000000000000028       0x20 ./Rlcd/board_touch_reserved.o
- .debug_frame   0x0000000000000048      0x354 ./Rlcd/rlcd_demo.o
- .debug_frame   0x000000000000039c      0x164 ./Rlcd/st7305.o
- .debug_frame   0x0000000000000500      0x200 ./Board/Peripheral/src/CH58x_clk.o
- .debug_frame   0x0000000000000700       0x90 ./Board/Peripheral/src/CH58x_gpio.o
- .debug_frame   0x0000000000000790      0x110 ./Board/Peripheral/src/CH58x_spi0.o
- .debug_frame   0x00000000000008a0      0x214 ./Board/Peripheral/src/CH58x_sys.o
+ .debug_frame   0x0000000000000048      0x3ac ./Rlcd/rlcd_demo.o
+ .debug_frame   0x00000000000003f4      0x164 ./Rlcd/st7305.o
+ .debug_frame   0x0000000000000558      0x200 ./Board/Peripheral/src/CH58x_clk.o
+ .debug_frame   0x0000000000000758       0x90 ./Board/Peripheral/src/CH58x_gpio.o
+ .debug_frame   0x00000000000007e8      0x110 ./Board/Peripheral/src/CH58x_spi0.o
+ .debug_frame   0x00000000000008f8      0x214 ./Board/Peripheral/src/CH58x_sys.o
 
 .debug_loclists
-                0x0000000000000000     0x215c
+                0x0000000000000000     0x21ef
  .debug_loclists
-                0x0000000000000000      0xe03 ./Rlcd/rlcd_demo.o
+                0x0000000000000000      0xe96 ./Rlcd/rlcd_demo.o
  .debug_loclists
-                0x0000000000000e03      0x36c ./Rlcd/st7305.o
+                0x0000000000000e96      0x36c ./Rlcd/st7305.o
  .debug_loclists
-                0x000000000000116f      0x8ad ./Board/Peripheral/src/CH58x_clk.o
+                0x0000000000001202      0x8ad ./Board/Peripheral/src/CH58x_clk.o
  .debug_loclists
-                0x0000000000001a1c      0x151 ./Board/Peripheral/src/CH58x_gpio.o
+                0x0000000000001aaf      0x151 ./Board/Peripheral/src/CH58x_gpio.o
  .debug_loclists
-                0x0000000000001b6d      0x180 ./Board/Peripheral/src/CH58x_spi0.o
+                0x0000000000001c00      0x180 ./Board/Peripheral/src/CH58x_spi0.o
  .debug_loclists
-                0x0000000000001ced      0x46f ./Board/Peripheral/src/CH58x_sys.o
+                0x0000000000001d80      0x46f ./Board/Peripheral/src/CH58x_sys.o

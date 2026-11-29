@@ -3,6 +3,7 @@
 #include "rlcd_font.h"
 #include "st7305.h"
 #include <stddef.h>
+#include <string.h>
 #define BLACK ST7305_COLOR_BLACK
 #define WHITE ST7305_COLOR_WHITE
 static RlcdPage page;
@@ -15,13 +16,13 @@ typedef enum { ICON_TYPE_A, ICON_SD, ICON_TYPE_C, ICON_ETH, ICON_CHIP } PortIcon
 /* Board topology, NOT USB descriptor discovery. Replace generic device labels
  * only when an actual data source is available. Disconnected ports retain type. */
 static const struct { const char *type; const char *device; PortIcon icon; } ports[7] = {
-    {"Type-A", "外接设备", ICON_TYPE_A},
-    {"SD",     "读卡器",   ICON_SD},
+    {"扩展C", "外接设备", ICON_TYPE_C},
+    {"SD卡",   "读卡器",   ICON_SD},
     {"Type-C", "外接设备", ICON_TYPE_C},
-    {"Type-A", "外接设备", ICON_TYPE_A},
-    {"Type-A", "外接设备", ICON_TYPE_A},
-    {"RJ45",   "网卡",     ICON_ETH},
-    {"板载",   "内部设备", ICON_CHIP}
+    {"USB-A", "外接设备", ICON_TYPE_A},
+    {"USB-A", "外接设备", ICON_TYPE_A},
+    {"ETH",   "网卡",     ICON_ETH},
+    {"CH334", "内部设备", ICON_CHIP}
 };
 /* 16-point sine approximation, +/-25 per mille = +/-2.5%. */
 static const int8_t wave[16] = {0,10,18,23,25,23,18,10,0,-10,-18,-23,-25,-23,-18,-10};
@@ -133,26 +134,79 @@ static void port_icon(int x,int y,PortIcon kind)
         }
     }
 }
-static void rate(int x,int y,int w,uint32_t n,int upload,uint8_t color,int align_right)
+/* Font-specific drawing for 15px rates and 9px unit labels. */
+static int small_text(int x,int y,const char *s,const RlcdGlyph *table,unsigned count,int draw)
 {
-    char s[16]; int width;
-    number(s,n); width=text_width(s)+text_width("↑")+3;
-    if(align_right) x+=w-width;
-    else x+=(w-width)/2;
-    text(x,y,upload?"↑":"↓",color);
-    text(x+text_width("↑")+3,y,s,color);
+    int start=x;
+    while(*s) {
+        unsigned i,row,col; uint32_t cp=codepoint(&s);
+        for(i=0;i<count;i++) if(table[i].code==cp) break;
+        if(i==count) continue;
+        if(draw) for(row=0;row<20;row++) for(col=0;col<24;col++)
+            if(table[i].rows[row] & (1UL<<col)) ST7305_DrawPixel(x+col,y+row,BLACK);
+        x+=table[i].advance;
+    }
+    return x-start;
+}
+static void line(int x0,int y0,int x1,int y1)
+{
+    int dx=x1>x0?x1-x0:x0-x1, sx=x0<x1?1:-1;
+    int dy=y1>y0?y0-y1:y1-y0, sy=y0<y1?1:-1, err=dx+dy;
+    for(;;) {
+        int e2;
+        ST7305_DrawPixel(x0,y0,BLACK);
+        if(x0==x1 && y0==y1) break;
+        e2=2*err;
+        if(e2>=dy) { err+=dy; x0+=sx; }
+        if(e2<=dx) { err+=dx; y0+=sy; }
+    }
+}
+static void compact_rate(int x,int y,uint32_t value,int upload)
+{
+    char s[16]; int width,tip=upload?y+2:y+12,tail=upload?y+12:y+2;
+    number(s,value);
+    width=small_text(0,0,s,rlcd_rate_glyphs,rlcd_rate_glyph_count,0);
+    line(x+8,tail,x+8,tip);
+    line(x+5,tip+(upload?3:-3),x+8,tip);
+    line(x+11,tip+(upload?3:-3),x+8,tip);
+    small_text(x+58-width,y,s,rlcd_rate_glyphs,rlcd_rate_glyph_count,1);
+    small_text(x+61,y+6,"MiB/s",rlcd_unit_glyphs,rlcd_unit_glyph_count,1);
+}
+static void internal_devices(void)
+{
+    /* 8px inset: 14px outer radius - 8px = 6px inner radius.
+     * Bottom outer-facing corners share centres; the top reserves a header. */
+    card(204,104,88,184,14,0,!connected(6));
+    text(211,109,"P7",BLACK); center(204,129,88,"CH334",BLACK);
+    right(285,109,connected(6)?"U2":"- -",BLACK);
+    card(212,152,72,60,6,0,!connected(6));
+    card(212,220,72,60,6,0,!connected(6));
+    /* 3.5mm headphone: symmetric crown, earpads and cable. */
+    line(237,168,237,164); line(237,164,241,160);
+    line(241,160,245,158); line(245,158,250,158);
+    line(250,158,254,160); line(254,160,258,164); line(258,164,258,168);
+    ST7305_FillRect(236,167,4,10,BLACK); ST7305_FillRect(256,167,4,10,BLACK);
+    line(258,176,254,179); line(254,179,249,179);
+    /* Generic USB trident for the second child. */
+    line(248,246,248,227); line(248,227,244,231); line(248,227,252,231);
+    line(248,241,240,236); line(240,236,240,231); card(237,226,5,5,2,1,0);
+    line(248,239,256,234); line(256,234,256,230);
+    ST7305_FillRect(254,226,5,5,BLACK); card(246,244,5,5,2,1,0);
+    /* Child states are demonstration placeholders, not CH334 discovery. */
+    center(212,185,72,connected(6)?"U2":"- -",BLACK);
+    center(212,253,72,connected(6)?"U2":"- -",BLACK);
 }
 static void header(void)
 {
-    static const char *const titles[]={"总览","速率","设置"};
-    int i,x=353;
+    static const char *const titles[]={"CH637 Hub 状态台","设置"};
+    int i,x=363;
     text(12,16,titles[page],BLACK);
     if(page==RLCD_OVERVIEW) {
         char s[]="0/7"; unsigned count=0;
         for(i=0;i<7;i++) count+=connected(i);
-        s[0]=(char)('0'+count); right(341,16,s,BLACK);
+        s[0]=(char)('0'+count); right(350,16,s,BLACK);
     }
-    for(i=0;i<3;i++) { int w=i==(int)page?15:5; card(x,23,w,5,2,1,0); x+=w+5; }
+    for(i=0;i<2;i++) { int w=i==(int)page?15:5; card(x,23,w,5,2,1,0); x+=w+5; }
 }
 /* Shared identity row: port number, physical connector icon, USB category. */
 static void port_heading(int x,int y,int w,unsigned p)
@@ -160,40 +214,34 @@ static void port_heading(int x,int y,int w,unsigned p)
     char label[]="P1"; label[1]+=(char)p;
     text(x+7,y,label,BLACK);
     port_icon(x+(w-18)/2,y+1,ports[p].icon);
-    right(x+w-7,y,connected(p)?protocol[p]:"—",BLACK);
+    right(x+w-7,y,connected(p)?protocol[p]:"- -",BLACK);
 }
 static void overview(void)
 {
-    unsigned i;
-    card(12,48,376,68,12,1,0);
-    text(24,60,"UP · Type-C",WHITE); right(376,60,"U3",WHITE);
-    text(24,86,"链路速率",WHITE); right(376,86,"5 Gbps",WHITE);
-    for(i=0;i<7;i++) {
-        int x=12+(i%4)*96,y=124+(i/4)*86;
-        card(x,y,88,78,12,0,!connected(i));
-        port_heading(x,y+7,88,i);
-        center(x,y+30,88,ports[i].type,BLACK);
-        center(x,y+54,88,connected(i)?ports[i].device:"未连接",BLACK);
-    }
-}
-static void rates(void)
-{
+    static const uint8_t order[6]={0,2,1,4,3,5};
+    static const uint16_t xs[6]={12,108,300,12,108,300};
+    static const uint16_t ys[6]={104,104,104,200,200,200};
     unsigned i,n=0; uint32_t sum_down=0,sum_up=0;
+    char value[16],label[32];
     for(i=0;i<7;i++) { sum_down+=down[i]; sum_up+=up[i]; }
-    card(12,48,376,68,12,1,0);
-    text(24,60,"UP · 端口合计",WHITE);
-    rate(24,86,160,sum_down,0,WHITE,0); rate(216,86,160,sum_up,1,WHITE,1);
-    text(12,128,"MiB/s",BLACK); right(388,128,"↓ 下传 / ↑ 上传",BLACK);
-    for(i=0;i<7;i++) if(connected(i)) {
-        int x=12+(n%4)*96-(n%4)/2,y=156+(n/4)*69;
-        int w=(n%2)?89:90;
-        card(x,y,w,63,8,0,0);
-        port_heading(x,y+4,w,i);
-        rate(x,y+22,w,down[i],0,BLACK,0);
-        rate(x,y+40,w,up[i],1,BLACK,0);
-        n++;
+    card(12,48,376,48,10,1,0);
+    text(24,53,"UP · Type-C",WHITE); right(376,53,"U3 · 5 Gbps",WHITE);
+    /* Aggregate includes P7; hiding its card speeds does not remove traffic. */
+    number(value,sum_down); strcpy(label,"↓"); strcat(label,value); strcat(label," MiB/s");
+    text(24,74,label,WHITE);
+    number(value,sum_up); strcpy(label,"↑"); strcat(label,value); strcat(label," MiB/s");
+    right(376,74,label,WHITE);
+    for(n=0;n<6;n++) {
+        int x=xs[n],y=ys[n]; i=order[n];
+        card(x,y,88,88,10,0,!connected(i));
+        port_heading(x,y+5,88,i);
+        center(x,y+25,88,ports[i].type,BLACK);
+        if(connected(i)) {
+            compact_rate(x,y+45,down[i],0);
+            compact_rate(x,y+65,up[i],1);
+        }
     }
-    if(!n) center(12,197,376,"无已连接下行端口",BLACK);
+    internal_devices();
 }
 static void field(int x,int y,const char *name,const char *value)
 {
@@ -211,7 +259,7 @@ static void settings(void)
 void RlcdDemo_Render(void)
 {
     ST7305_Clear(); header();
-    if(page==RLCD_OVERVIEW) overview(); else if(page==RLCD_RATES) rates(); else settings();
+    if(page==RLCD_OVERVIEW) overview(); else settings();
     ST7305_Flush();
 }
 void RlcdDemo_Init(void)
@@ -224,7 +272,7 @@ void RlcdDemo_SetPage(RlcdPage p)
     if((unsigned)p>RLCD_SETTINGS) return;
     page=p; seconds=0; RlcdDemo_Render();
 }
-void RlcdDemo_NextPage(void) { RlcdDemo_SetPage((RlcdPage)((page+1)%3)); }
+void RlcdDemo_NextPage(void) { RlcdDemo_SetPage((RlcdPage)((page+1)%2)); }
 void RlcdDemo_SetScene(RlcdScene s)
 {
     if((unsigned)s>RLCD_DISCONNECTED) return;
@@ -236,5 +284,5 @@ void RlcdDemo_Tick1s(void)
 {
     if(animation) { phase=(phase+1)&15; update_data(); }
     if(auto_cycle && ++seconds>=6) { RlcdDemo_NextPage(); return; }
-    if(page==RLCD_RATES && animation) RlcdDemo_Render();
+    if(page==RLCD_OVERVIEW && animation) RlcdDemo_Render();
 }
