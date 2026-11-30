@@ -1,0 +1,18 @@
+# CH585 packaging-only workspace. Crate sources are unchanged upstream 0.17.0.
+[workspace]
+resolver = "2"
+members = ["engine/core", "engine/spec", "engine/drivers", "engine/package", "engine/modules/media", "engine/render", "engine/raster"]
+[workspace.package]
+version = "0.17.0"
+edition = "2024"
+rust-version = "1.93"
+license = "MIT"
+repository = "https://github.com/pocket-nexus/pocketjs"
+[workspace.dependencies]
+pocket-spec = { path = "engine/spec", version = "0.17.0", default-features = false }
+pocket-drivers = { path = "engine/drivers", version = "0.17.0", default-features = false }
+pocket-package = { path = "engine/package", version = "0.17.0", default-features = false }
+pocket-media = { path = "engine/modules/media", version = "0.17.0", default-features = false }
+pocket-render = { path = "engine/render", version = "0.17.0", default-features = false }
+pocket-raster = { path = "engine/raster", version = "0.17.0", default-features = false }
+serde_json = "1"

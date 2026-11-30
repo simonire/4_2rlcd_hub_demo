@@ -1,0 +1,12 @@
+GNU Unifont 17.0.05
+https://unifoundry.com/unifont/index.html
+Source: https://unifoundry.com/pub/unifont/unifont-17.0.05/font-builds/unifont-17.0.05.bdf.gz
+
+Copyright (C) 1998-2026 Roman Czyborra, Paul Hardy, Qianqian Fang, Andrew Miller,
+Johnnie Weaver, David Corbett, Ælla Chiana Moskopp, Rebecca Bettencourt,
+Minseo Lee, Ho-Seok Ee, et al.
+
+The BDF declares SIL Open Font License version 1.1 and GPLv2+ with the GNU
+Font Embedding Exception. This project's derived bitmap subset uses the
+OFL-1.1 option. Full OFL-1.1 terms are included in OFL-1.1.txt.
+The subset is named CH637 Bitmap UI Subset; original BDFs remain unmodified.

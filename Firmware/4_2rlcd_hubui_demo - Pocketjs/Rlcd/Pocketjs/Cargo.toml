@@ -1,0 +1,19 @@
+[package]
+name = "ch585-pocket-native"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+pocketjs-core = { path = "vendor/pocketjs/engine/core" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[workspace]
+exclude = ["vendor/pocketjs"]
